@@ -1,5 +1,5 @@
 {
- "lastReviewed": "2026-11-23",
+ "lastReviewed": "2026-11-30",
  "note": "Built from union contracts, city/county records, recruiting material and news, cross-checked against a union member's statewide survey (Oct. 2026). 'Reported' means a credible claim without a public document yet.",
  "departments": [
   {
@@ -278,9 +278,9 @@
    "name": "Tallahassee Fire Department",
    "region": "Panhandle",
    "status": "talks",
-   "detail": "A proposed 20-year city-county fire services deal announced Nov. 12, 2026 includes moving firefighters from about 53 hours a week to a 42-hour, 24-on/72-off schedule. The firefighters' union says it expects to bargain over it next year, and both commissions still have to vote on the deal.",
-   "source": "https://www.wctv.tv/2026/11/13/firefighters-react-potential-fire-services-deal-between-city-county/",
-   "updated": "2026-11-13"
+   "detail": "A 20-year city-county fire services framework would move firefighters from about 53 hours a week to a 42-hour (24/72) schedule. Leon County approved it unanimously on Nov. 16, 2026; the City Commission put off its vote to January 2027. Bargaining on the 42-hour week is planned by February 2027, with the final agreement due in March 2027.",
+   "source": "https://tallahasseereports.com/2026/11/17/leon-county-fire-services-agreement-approval-marks-major-breakthrough-financial-questions-remain/",
+   "updated": "2026-11-17"
   }
  ]
 }
