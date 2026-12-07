@@ -1,5 +1,5 @@
 {
- "lastReviewed": "2026-11-30",
+ "lastReviewed": "2026-12-07",
  "note": "Built from union contracts, city/county records, recruiting material and news, cross-checked against a union member's statewide survey (Oct. 2026). 'Reported' means a credible claim without a public document yet.",
  "departments": [
   {
@@ -62,7 +62,7 @@
    "name": "Polk County Fire Rescue",
    "region": "Central FL",
    "status": "staffing",
-   "detail": "Firefighters' contract secures a D-shift (24/72, 42 hours) no later than Oct. 1, 2027, and the paramedics' union reached a matching tentative D-shift deal on Oct. 12, 2026. Both still need union ratification and a county commission vote; no final approval found as of Nov. 23, 2026.",
+   "detail": "Firefighters' contract secures a D-shift (24/72, 42 hours) no later than Oct. 1, 2027, and the paramedics' union reached a matching tentative D-shift deal on Oct. 12, 2026. Both still need union ratification and a county commission vote; no final approval found as of Dec. 7, 2026.",
    "source": "https://www.polkfl.gov/news/polk-county-i-a-e-p-union-reach-tentative-contract-agreement/",
    "updated": "2026-10-12"
   },
@@ -281,6 +281,22 @@
    "detail": "A 20-year city-county fire services framework would move firefighters from about 53 hours a week to a 42-hour (24/72) schedule. Leon County approved it unanimously on Nov. 16, 2026; the City Commission put off its vote to January 2027. Bargaining on the 42-hour week is planned by February 2027, with the final agreement due in March 2027.",
    "source": "https://tallahasseereports.com/2026/11/17/leon-county-fire-services-agreement-approval-marks-major-breakthrough-financial-questions-remain/",
    "updated": "2026-11-17"
+  },
+  {
+   "name": "Coconut Creek Fire Rescue",
+   "region": "South FL",
+   "status": "staffing",
+   "detail": "A new three-year contract with IAFF Local 3080 (Oct. 2026 to Sept. 2029), set for a Sept. 24, 2026 commission vote, cuts the average week from 48 to 42 hours around Oct. 1, 2027 (sooner if feasible) and ends Kelly Days. Like Greenacres, it uses a 24-on/48-off/24-on/96-off rotation rather than a straight 24/72.",
+   "source": "https://coconutcreeknews.net/new-contract-would-raise-pay-shorten-workweek-for-firefighters-p3621-220.htm",
+   "updated": "2026-09-22"
+  },
+  {
+   "name": "Destin Fire Control District",
+   "region": "Panhandle",
+   "status": "on",
+   "detail": "The district's official hiring page advertises a 24/72 schedule, and its staff roster lists a D shift. The page carries no posting date; it was checked on Dec. 7, 2026.",
+   "source": "https://www.destinfire.gov/employment-applications",
+   "updated": "2026-12-07"
   }
  ]
 }
