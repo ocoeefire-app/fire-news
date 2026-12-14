@@ -1,5 +1,5 @@
 {
- "lastReviewed": "2026-12-07",
+ "lastReviewed": "2026-12-14",
  "note": "Built from union contracts, city/county records, recruiting material and news, cross-checked against a union member's statewide survey (Oct. 2026). 'Reported' means a credible claim without a public document yet.",
  "departments": [
   {
@@ -62,7 +62,7 @@
    "name": "Polk County Fire Rescue",
    "region": "Central FL",
    "status": "staffing",
-   "detail": "Firefighters' contract secures a D-shift (24/72, 42 hours) no later than Oct. 1, 2027, and the paramedics' union reached a matching tentative D-shift deal on Oct. 12, 2026. Both still need union ratification and a county commission vote; no final approval found as of Dec. 7, 2026.",
+   "detail": "Firefighters' contract secures a D-shift (24/72, 42 hours) no later than Oct. 1, 2027, and the paramedics' union reached a matching tentative D-shift deal on Oct. 12, 2026. Both still need union ratification and a county commission vote; no final approval found as of Dec. 14, 2026.",
    "source": "https://www.polkfl.gov/news/polk-county-i-a-e-p-union-reach-tentative-contract-agreement/",
    "updated": "2026-10-12"
   },
@@ -142,7 +142,7 @@
    "name": "Tampa Fire Rescue",
    "region": "Tampa Bay",
    "status": "talks",
-   "detail": "The 2025\u20132028 contract keeps a 48-hour week with Kelly Days but adds flex days in 2027 and 2028 explicitly as a step toward a reduced work week.",
+   "detail": "The 2025–2028 contract keeps a 48-hour week with Kelly Days but adds flex days in 2027 and 2028 explicitly as a step toward a reduced work week.",
    "source": "https://www.tampa.gov/sites/default/files/document/2026/iaff-2025-2028-ratified-with-pay-tables-and-signatures-ada-compliant.pdf",
    "updated": "2025-10-01"
   },
@@ -158,7 +158,7 @@
    "name": "North Collier Fire Rescue",
    "region": "Southwest FL",
    "status": "on",
-   "detail": "2025\u20132028 contract put the Rescue Division on 24/72 at ratification (Oct. 2025) and requires Operations to move to a four-platoon 24/72 no later than Oct. 1, 2026.",
+   "detail": "2025–2028 contract put the Rescue Division on 24/72 at ratification (Oct. 2025) and requires Operations to move to a four-platoon 24/72 no later than Oct. 1, 2026.",
    "source": "https://www.northcollierfire.com/files/assets/public/v/1/documents/cba-2025-2028_final__20260205.pdf",
    "updated": "2026-02-05"
   },
@@ -190,7 +190,7 @@
    "name": "Tamarac Fire Rescue",
    "region": "South FL",
    "status": "talks",
-   "detail": "The 2024\u20132027 contract keeps 24/48 but requires the city to meet the union by Oct. 25, 2026 to discuss moving to 24/72, including costs and staffing.",
+   "detail": "The 2024–2027 contract keeps 24/48 but requires the city to meet the union by Oct. 25, 2026 to discuss moving to 24/72, including costs and staffing.",
    "source": "https://www.tamarac.gov/DocumentCenter/View/12408/Fire-Collective-Bargaining-Agreement-2024-2027",
    "updated": "2024-10-01"
   },
@@ -214,7 +214,7 @@
    "name": "Titusville Fire Department",
    "region": "Central FL",
    "status": "staffing",
-   "detail": "City Council approved the 2025\u20132028 IAFF Local 2445 contract on May 12, 2026; it includes a move to a 24/72 schedule starting in 2027. Exact start date not stated.",
+   "detail": "City Council approved the 2025–2028 IAFF Local 2445 contract on May 12, 2026; it includes a move to a 24/72 schedule starting in 2027. Exact start date not stated.",
    "source": "https://talkoftitusville.com/2026/05/11/titusville-city-council-to-vote-on-labor-contracts-royal-oak-study-and-wellfield-expansion/",
    "updated": "2026-05-12"
   },
@@ -278,9 +278,9 @@
    "name": "Tallahassee Fire Department",
    "region": "Panhandle",
    "status": "talks",
-   "detail": "A 20-year city-county fire services framework would move firefighters from about 53 hours a week to a 42-hour (24/72) schedule. Leon County approved it unanimously on Nov. 16, 2026; the City Commission put off its vote to January 2027. Bargaining on the 42-hour week is planned by February 2027, with the final agreement due in March 2027.",
-   "source": "https://tallahasseereports.com/2026/11/17/leon-county-fire-services-agreement-approval-marks-major-breakthrough-financial-questions-remain/",
-   "updated": "2026-11-17"
+   "detail": "A proposed 20-year city-county fire services agreement would move firefighters from about 53 hours a week to a 42-hour (24/72) schedule. Leon County approved it on Nov. 16, 2026, but on Dec. 9 the City Commission only extended the current county contract by one year and set a workshop for early 2027; officials want a deal around the end of January 2027.",
+   "source": "https://bytewire.news/tallahassee-extends-county-fire-contract-one-year-as-20-year-deal-with-47-fee-increase-looms/",
+   "updated": "2026-12-09"
   },
   {
    "name": "Coconut Creek Fire Rescue",
