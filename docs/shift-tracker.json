@@ -1,5 +1,5 @@
 {
- "lastReviewed": "2026-12-14",
+ "lastReviewed": "2026-12-15",
  "note": "Built from union contracts, city/county records, recruiting material and news, cross-checked against a union member's statewide survey (Oct. 2026). 'Reported' means a credible claim without a public document yet.",
  "departments": [
   {
@@ -62,9 +62,9 @@
    "name": "Polk County Fire Rescue",
    "region": "Central FL",
    "status": "staffing",
-   "detail": "Firefighters' contract secures a D-shift (24/72, 42 hours) no later than Oct. 1, 2027, and the paramedics' union reached a matching tentative D-shift deal on Oct. 12, 2026. Both still need union ratification and a county commission vote; no final approval found as of Dec. 14, 2026.",
-   "source": "https://www.polkfl.gov/news/polk-county-i-a-e-p-union-reach-tentative-contract-agreement/",
-   "updated": "2026-10-12"
+   "detail": "Firefighters' new contract (IAFF Local 3531) was approved in mid-November 2026 and runs through Sept. 30, 2029. It adds a D-shift (24/72, 42 hours) no later than Oct. 1, 2027; a regional union news page says the county commission gave the approval. The paramedics' matching deal was still tentative when last reported in October 2026.",
+   "source": "https://awf.labortools.com/listen/polk-county-firefighters-jon-hall-on-a-42-hour-work-week-contract",
+   "updated": "2026-11-24"
   },
   {
    "name": "St. Johns County Fire Rescue",
@@ -158,7 +158,7 @@
    "name": "North Collier Fire Rescue",
    "region": "Southwest FL",
    "status": "on",
-   "detail": "2025–2028 contract put the Rescue Division on 24/72 at ratification (Oct. 2025) and requires Operations to move to a four-platoon 24/72 no later than Oct. 1, 2026.",
+   "detail": "2025–2028 contract put the Rescue Division on 24/72 at ratification (Oct. 2025) and requires Operations to move to a four-platoon 24/72 no later than Oct. 1, 2026. The Operations start isn't confirmed: the district's website still described a three-shift schedule when checked Dec. 15, 2026.",
    "source": "https://www.northcollierfire.com/files/assets/public/v/1/documents/cba-2025-2028_final__20260205.pdf",
    "updated": "2026-02-05"
   },
@@ -206,9 +206,9 @@
    "name": "Miramar Fire Rescue",
    "region": "South FL",
    "status": "on",
-   "detail": "The city's 2026 firefighter recruiting (through its testing partner) advertises 'Now Offering 24/72 Schedule.' The city's own pages don't state the rotation.",
-   "source": "https://www.publicsafetyanswers.com/miramar",
-   "updated": "2026-05-15"
+   "detail": "The city's contract with its firefighters' union set a 42-hour week on 24 on / 72 off effective Oct. 1, 2026, replacing 24/48. The city's 2026 recruiting also advertised 24/72. No announcement since October confirming the changeover was found.",
+   "source": "https://www.miramarfl.gov/files/assets/public/v/1/human-resources/documents/iaff-contract-2024-2027.pdf",
+   "updated": "2026-10-01"
   },
   {
    "name": "Titusville Fire Department",
