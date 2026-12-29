@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:00:01.983166+00:00",
+ "updated": "2026-12-29T17:14:59.529984+00:00",
  "sources": [
   {
    "name": "Statter911",
@@ -24,7 +24,7 @@
   {
    "name": "FireRescue1",
    "ok": true,
-   "count": 21
+   "count": 20
   },
   {
    "name": "Firehouse",
@@ -34,12 +34,12 @@
   {
    "name": "EMS1",
    "ok": true,
-   "count": 16
+   "count": 18
   },
   {
    "name": "JEMS",
    "ok": true,
-   "count": 9
+   "count": 10
   },
   {
    "name": "UL FSRI (news)",
@@ -59,40 +59,41 @@
   {
    "name": "NFPA (news)",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "name": "Line of Duty Deaths (news)",
-   "ok": false
+   "ok": true,
+   "count": 17
   },
   {
    "name": "NIOSH Fatality Reports (news)",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "name": "Florida Fire Service (news)",
-   "ok": false
+   "ok": true,
+   "count": 15
   },
   {
    "name": "Ocoee / West Orange (news)",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "name": "Orange County Fire Rescue (news)",
    "ok": true,
-   "count": 5
+   "count": 7
   },
   {
    "name": "Central FL fire unions (news)",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "name": "Central FL firefighter contracts (news)",
-   "ok": true,
-   "count": 7
+   "ok": false
   },
   {
    "name": "Orange County Professional Firefighters (news)",
@@ -107,17 +108,17 @@
   {
    "name": "Florida Professional Firefighters (news)",
    "ok": true,
-   "count": 22
+   "count": 20
   },
   {
    "name": "24/72 schedule news (Florida)",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "name": "D-shift news (Florida)",
    "ok": true,
-   "count": 1
+   "count": 6
   }
  ],
  "items": [
@@ -128,34 +129,250 @@
    "feed": "NIST Fire Research",
    "category": "Research",
    "summary": "An interactive workshop discussing the use of super intelligence in the fire service will be hosted, on-site, at the National Institute of Standards and Technology (NIST) in Gaithersburg, MD. The focus of the workshop\u2026",
-   "date": "2026-12-28T19:59:55.494990+00:00"
+   "date": "2026-12-29T17:14:53.833124+00:00"
   },
   {
-   "title": "Honolulu first responders rescue ill teen from hiking trail",
-   "link": "https://www.ems1.com/air-medical-transport/honolulu-first-responders-rescue-ill-teen-from-hiking-trail",
+   "title": "Kansas City (MO) Firefighter\u2019s Puzzling Disease Caused Years of Pain. How He Lives with It",
+   "link": "https://www.firefighternation.com/health-wellness/kansas-city-mo-firefighters-puzzling-disease-caused-years-of-pain-how-he-lives-with-it/",
+   "source": "Firefighter Nation",
+   "feed": "Firefighter Nation",
+   "category": "News",
+   "summary": "Alpha-gal syndrome, a tick-linked allergy growing more common in Missouri and across the U.S., has upended Kansas City Fire Capt. Kevin McMahon\u2019s diet and work.",
+   "date": "2026-12-29T16:55:53+00:00"
+  },
+  {
+   "title": "Petersburg, VA, Fire Chief Shuts Down Interstates to Protect Operating Crews",
+   "link": "https://www.firehouse.com/safety-health/video/55427432/petersburg-va-fire-chief-shuts-down-interstates-to-protect-operating-crews",
+   "source": "Firehouse",
+   "feed": "Firehouse",
+   "category": "News",
+   "summary": "Shutting down one or two lanes of I-95 or I-85 isn't working as drivers aren't paying attention, Petersburg Fire Chief Wayne Hoover said.",
+   "date": "2026-12-29T16:17:19+00:00"
+  },
+  {
+   "title": "Toledo Woman Killed in MI Crash; Other Driver Arrested",
+   "link": "https://www.jems.com/ems-operations/toledo-woman-killed-in-mi-crash-other-driver-arrested/",
+   "source": "JEMS",
+   "feed": "JEMS",
+   "category": "EMS",
+   "summary": "A 35-year-old Toledo woman died in a three-vehicle crash in Bedford Township, Michigan, and a 44-year-old Toledo woman was arrested, the Monroe County Sheriff\u2019s Office said.",
+   "date": "2026-12-29T16:02:53+00:00"
+  },
+  {
+   "title": "Eight Displaced After Naugatuck Condo Fire Prompts Crews to Return Hours Later",
+   "link": "https://www.fireengineering.com/firefighting/eight-displaced-after-naugatuck-condo-fire-prompts-crews-to-return-hours-later/",
+   "source": "Fire Engineering",
+   "feed": "Fire Engineering",
+   "category": "Training",
+   "summary": "A fire in an eight-unit Naugatuck condo displaced residents and required firefighters to respond twice due to attic smoke, causing extra damage; one firefighter was injured but is OK.",
+   "date": "2026-12-29T15:47:41+00:00"
+  },
+  {
+   "title": "Two Dead, One Critically Injured in LA House Fire",
+   "link": "https://www.fireengineering.com/firefighting/two-dead-one-critically-injured-in-la-house-fire/",
+   "source": "Fire Engineering",
+   "feed": "Fire Engineering",
+   "category": "Training",
+   "summary": "A two-alarm house fire on Atkinson Street in Baton Rouge left two people dead and one critically injured. The State Fire Marshal is investigating the cause.",
+   "date": "2026-12-29T15:37:50+00:00"
+  },
+  {
+   "title": "Conn. firefighters' union, officials push back on shift of paramedic services to AMR",
+   "link": "https://www.ems1.com/labor-issues/conn-firefighters-union-officials-push-back-on-shift-of-paramedic-services-to-amr",
    "source": "EMS1",
    "feed": "EMS1",
    "category": "EMS",
-   "summary": "Five units and 17 personnel responded, and a helicopter hoisted the ill teen from the Manana Trail after she couldn't descend on her own",
-   "date": "2026-12-28T18:08:42+00:00"
+   "summary": "New Haven firefighter groups and some officials are challenging the Jan. 1 move of paramedic services to AMR, which the mayor says won't hurt care",
+   "date": "2026-12-29T15:31:54+00:00"
+  },
+  {
+   "title": "Train Hits 18-wheeler in TX, Trapping Driver for 45 Minutes",
+   "link": "https://www.jems.com/ems-operations/train-hits-18-wheeler-in-tx-trapping-driver-for-45-minutes/",
+   "source": "JEMS",
+   "feed": "JEMS",
+   "category": "EMS",
+   "summary": "A train car collided with a semi-truck in Cleburne Monday, trapping the driver for 45 minutes before crews freed him and flew him to a Fort Worth hospital.",
+   "date": "2026-12-29T15:25:22+00:00"
+  },
+  {
+   "title": "Wildland Firefighter Casualty Aid Bill Reported to House",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOck4zcElXZFM2akdjQlJFLUJ2b2lpWi1XcGZWYWo3c2N6UGxtWTA0Y3VGM1RjVnFEQjNETXJBcVIyQ3B6YzVYajQzOFg3TXZSdkdQNWhhdnNZaVZuQ3pnTzk0eDQ2cjBkLTN3NlpOWHJ6MHcwQzFaWW5DRThqQQ?oc=5",
+   "source": "Legis1",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-29T14:26:15+00:00"
+  },
+  {
+   "title": "N.H. towns hire consultant for regional EMS transport study",
+   "link": "https://www.ems1.com/ems-grant-center/n-h-towns-hire-consultant-for-regional-ems-transport-study",
+   "source": "EMS1",
+   "feed": "EMS1",
+   "category": "EMS",
+   "summary": "A $75,000 grant-funded study will examine how Goffstown, Dunbarton, New Boston and Weare deliver EMS and whether regional collaboration could cut costs",
+   "date": "2026-12-29T13:57:31+00:00"
+  },
+  {
+   "title": "Carroll County, MD, Fire Chief Says Required Cancer Screenings Lack Proper Funding",
+   "link": "https://www.firehouse.com/safety-health/cancer-prevention/news/55427380/carroll-county-md-fire-chief-says-required-cancer-screenings-lack-funding",
+   "source": "Firehouse",
+   "feed": "Firehouse",
+   "category": "News",
+   "summary": "While the state law is well-intentioned, Carroll County Fire Chief Michael Robinson said it lacks guidance and proper funding.",
+   "date": "2026-12-29T13:44:24+00:00"
+  },
+  {
+   "title": "Private Paramedics Taking Over in New Haven, CT",
+   "link": "https://www.firehouse.com/ems/video/55427374/private-paramedics-take-over-in-new-haven-ct",
+   "source": "Firehouse",
+   "feed": "Firehouse",
+   "category": "News",
+   "summary": "New Haven firefighters will continue to provide basic life support calls while AMR medics will upgrade the care.",
+   "date": "2026-12-29T13:18:25+00:00"
+  },
+  {
+   "title": "Mich. deputy fire marshal says supervisors told her not to report possible trafficking at hotel",
+   "link": "https://www.firerescue1.com/community-risk-reduction/mich-deputy-fire-marshal-says-supervisors-told-her-not-to-report-possible-trafficking-at-hotel",
+   "source": "FireRescue1",
+   "feed": "FireRescue1",
+   "category": "News",
+   "summary": "A Dearborn deputy fire marshal says supervisors told her not to report possible human trafficking at a former hotel, a memo shows",
+   "date": "2026-12-29T13:06:16+00:00"
+  },
+  {
+   "title": "Firefighters: Don\u2019t Blame Leadership Until You Look in the Mirror",
+   "link": "https://www.firehouse.com/leadership/blog/55420028/firefighters-dont-blame-leadership-until-you-look-in-the-mirror",
+   "source": "Firehouse",
+   "feed": "Firehouse",
+   "category": "News",
+   "summary": "Robert Moran believes that only firefighters who excel in terms of competency, responsibility and accountability should consider themselves in position to challenge their fire chief about the same.",
+   "date": "2026-12-29T13:00:00+00:00"
+  },
+  {
+   "title": "Photos: Dallas Fire-Rescue Creates Unique Training Experience for Special Olympics Athletes",
+   "link": "https://www.firehouse.com/operations-training/media-gallery/55426900/photos-dallas-fire-rescue-creates-unique-training-experience-for-special-olympics-athletes",
+   "source": "Firehouse",
+   "feed": "Firehouse",
+   "category": "News",
+   "summary": "Dallas Fire-Rescue\u2019s F.I.R.E. Heroes program gave Special Olympics athletes lessons in firefighting skills, safety and teamwork.",
+   "date": "2026-12-29T12:58:22+00:00"
+  },
+  {
+   "title": "Fla. fire chief resigns, says city manager's firing of deputy chief endangered public",
+   "link": "https://www.firerescue1.com/fire-chief/fla-fire-chief-resigns-says-city-managers-firing-of-deputy-chief-endangered-public",
+   "source": "FireRescue1",
+   "feed": "FireRescue1",
+   "category": "News",
+   "summary": "Boynton Beach Chief Hugh Bruder accused the city manager of damaging his reputation, while the city says it eliminated the deputy chief position to save about $600,000 a year",
+   "date": "2026-12-29T12:47:55+00:00"
+  },
+  {
+   "title": "Hands-On Firefighter Training: Drill Design, Company Officer Development, and Hose Stretching",
+   "link": "https://www.fireengineering.com/firefighter-training/hands-on-firefighter-training-drill-design-company-officer-development-and-hose-stretching/",
+   "source": "Fire Engineering",
+   "feed": "Fire Engineering",
+   "category": "Training",
+   "summary": "Retired officer Todd Edwards discusses realistic, hands-on firefighter training to improve decision-making under pressure, focusing on scenario development, hose stretching, and adapting drills to resources.",
+   "date": "2026-12-29T12:22:04+00:00"
+  },
+  {
+   "title": "S.C. city approves 4-platoon staffing model for fire department",
+   "link": "https://www.firerescue1.com/fire-department-management/s-c-city-approves-4-platoon-staffing-model-for-fire-department",
+   "source": "FireRescue1",
+   "feed": "FireRescue1",
+   "category": "News",
+   "summary": "Goose Creek city council approves adding a fourth platoon and 18 firefighters to reduce fatigue and keep pace with population growth",
+   "date": "2026-12-29T12:21:26+00:00"
+  },
+  {
+   "title": "Former Ala. battalion chief pleads guilty to COVID relief theft",
+   "link": "https://www.firerescue1.com/legal/former-ala-battalion-chief-pleads-guilty-to-covid-relief-theft",
+   "source": "FireRescue1",
+   "feed": "FireRescue1",
+   "category": "News",
+   "summary": "Former Birmingham Fire and Rescue Battalion Chief Sebastian Carrillo pleaded guilty to theft and tax charges tied to COVID relief funds",
+   "date": "2026-12-29T12:05:24+00:00"
+  },
+  {
+   "title": "Hallway beds become permanent fixtures in crowded Minn. EDs",
+   "link": "https://www.ems1.com/hospital/hallway-beds-become-permanent-fixtures-in-crowded-minn-eds",
+   "source": "EMS1",
+   "feed": "EMS1",
+   "category": "EMS",
+   "summary": "Hospitals like Mercy in Coon Rapids are treating patients in labeled hallway beds as overcrowding continues, and a state senator wants the practice minimized",
+   "date": "2026-12-29T11:55:55+00:00"
+  },
+  {
+   "title": "Mass. assisted living facility fire prompts national sprinkler code changes",
+   "link": "https://www.firerescue1.com/nfpa/mass-assisted-living-facility-fire-prompts-national-sprinkler-code-changes",
+   "source": "FireRescue1",
+   "feed": "FireRescue1",
+   "category": "News",
+   "summary": "After the deadly Gabriel House fire in Fall River, Mass., NFPA amended NFPA 25 to require recalled and O-ring sprinklers to be replaced",
+   "date": "2026-12-29T11:35:55+00:00"
+  },
+  {
+   "title": "The Backstep Boys: After 15 Years, the Final Episode",
+   "link": "https://www.fireengineering.com/firefighting/fire-leadership/the-backstep-boys-after-15-years-the-final-episode/",
+   "source": "Fire Engineering",
+   "feed": "Fire Engineering",
+   "category": "Training",
+   "summary": "Ron Kanterman and Tom Aurnhammer are joined by some special guests in the final episode of their long-running podcast. Sponsored by Fire Facilities and The Fire Store.",
+   "date": "2026-12-28T23:59:00+00:00"
+  },
+  {
+   "title": "Webinar: The changing birth landscape: Preparing EMS for neonatal resuscitation",
+   "link": "https://www.ems1.com/patient-assessment/webinar-the-changing-birth-landscape-preparing-ems-for-neonatal-resuscitation",
+   "source": "EMS1",
+   "feed": "EMS1",
+   "category": "EMS",
+   "summary": "Prepare for out-of-hospital births and neonatal emergencies with evidence-based resuscitation strategies, newborn assessment and EMS readiness training.",
+   "date": "2026-12-28T22:39:02+00:00"
+  },
+  {
+   "title": "In honor of EMS providers who died in the line of duty in 2026",
+   "link": "https://www.ems1.com/line-of-duty-death-lodd/in-honor-of-ems-providers-who-died-in-the-line-of-duty-in-2026",
+   "source": "EMS1",
+   "feed": "EMS1",
+   "category": "EMS",
+   "summary": "A tribute to the professionals who made the ultimate sacrifice in service to their communities",
+   "date": "2026-12-28T22:08:49+00:00"
+  },
+  {
+   "title": "In 2026, these firefighters gave their all. We honor them now.",
+   "link": "https://www.firerescue1.com/year-in-review/in-2026-these-firefighters-gave-their-all-we-honor-them-now",
+   "source": "FireRescue1",
+   "feed": "FireRescue1",
+   "category": "News",
+   "summary": "A tribute to those who made the ultimate sacrifice in service to their communities",
+   "date": "2026-12-28T21:55:24+00:00"
+  },
+  {
+   "title": "Charity Toy Theft Allegations Sideline Highland Heights, OH, Fire Chief",
+   "link": "https://www.firehouse.com/careers-education/news/55427255/charity-toy-theft-allegations-sideline-highland-heights-oh-fire-chief",
+   "source": "Firehouse",
+   "feed": "Firehouse",
+   "category": "News",
+   "summary": "Highland Heights Fire Chief William Turner was placed on administrative leave as a probe continues.",
+   "date": "2026-12-28T19:05:37+00:00"
   },
   {
    "title": "Wis. firefighter, ambulance struck at Christmas Day crash scene",
-   "link": "https://www.firerescue1.com/apparatus-crash/wis-firefighter-ambulance-struck-at-christmas-day-crash-scene",
-   "source": "FireRescue1",
-   "feed": "FireRescue1",
-   "category": "News",
+   "link": "https://www.ems1.com/vehicle-crashes/wis-firefighter-ambulance-struck-at-christmas-day-crash-scene",
+   "source": "EMS1",
+   "feed": "EMS1",
+   "category": "EMS",
    "summary": "Crews had not yet set up traffic control at a rollover scene when a second driver struck a Crescent Volunteer Fire Department firefighter and an Oneida County ambulance",
-   "date": "2026-12-28T17:56:47+00:00"
+   "date": "2026-12-28T17:54:48+00:00"
   },
   {
-   "title": "Ohio fire chief placed on leave amid charity toy drive theft allegation",
-   "link": "https://www.firerescue1.com/legal/ohio-fire-chief-placed-on-leave-amid-charity-toy-drive-theft-allegation",
-   "source": "FireRescue1",
-   "feed": "FireRescue1",
-   "category": "News",
-   "summary": "The Executive director of Olivia's Dream charity said video surveillance footage reportedly shows Chief William Turner removing items from the Highland Heights Fire Department's collection of 26,000 toys",
-   "date": "2026-12-28T17:11:05+00:00"
+   "title": "World\u2019s shortest female firefighter works for St. Pete Beach Fire Rescue in Florida",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWXZaVWs3NlFLaWdta05FalNwZ0h1cXEycUw1ZEp2VDd1Wnd2YW12RDk3U0VGQkRxUXpBZVdJVW9PeWRCUGhEdkE1ZW8xLThtUm5BRzFPb2k0X0FXTmFKTHFaaGctRmE2ZDJCQndqeERKdHBxM0hjYzZHcUR1VlFBZ2hsMm84WHg0bkdjZElHekc2VHhkUW95aFBDUV9qT043VVRDM2VCZngyZEgydnFXREdBYndLbzZrR3dJWDg2bFFOOWVsc0E?oc=5",
+   "source": "dailydispatch.com",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
+   "summary": "",
+   "date": "2026-12-28T17:21:08+00:00"
   },
   {
    "title": "Firehouse.com Reviews 2026 Events Including 25th Anniversary of 9/11",
@@ -192,24 +409,6 @@
    "category": "News",
    "summary": "Highland Heights Fire Chief William Turner was placed on paid leave after being accused of taking items from a charity toy drive. Police are investigating.",
    "date": "2026-12-28T16:53:55+00:00"
-  },
-  {
-   "title": "Kan. firefighter's family escapes Christmas morning fire",
-   "link": "https://www.firerescue1.com/search-rescue/kan-firefighters-family-escapes-christmas-morning-fire",
-   "source": "FireRescue1",
-   "feed": "FireRescue1",
-   "category": "News",
-   "summary": "A fundraiser to assist the member, his wife and four children has raised more than $30,000 amid the total loss of their home",
-   "date": "2026-12-28T16:53:50+00:00"
-  },
-  {
-   "title": "Honolulu firefighters rescue ill teen from hiking trail",
-   "link": "https://www.firerescue1.com/search-rescue/honolulu-firefighters-rescue-ill-teen-from-hiking-trail",
-   "source": "FireRescue1",
-   "feed": "FireRescue1",
-   "category": "News",
-   "summary": "Five units and 17 personnel responded, and a helicopter hoisted the ill teen from the Manana Trail after she couldn't descend on her own",
-   "date": "2026-12-28T16:24:33+00:00"
   },
   {
    "title": "Kenosha County (WI) Gets New Hazmat-Equipped Fire Vehicle",
@@ -293,6 +492,15 @@
    "date": "2026-12-28T15:02:16+00:00"
   },
   {
+   "title": "FIREFIGHTER HISTORY \u2013 FIREFIGHTER TRAPPED AND DIES IN FIRE COLLAPSE OF CONDOMINIUM \u2013 CUMMING, GEORGIA \u2013 DECEMBER 28, 1996",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRzlUYnZUdHlRWGh2SnNjRDZBQnB0SUVTNGZlVXpIVDRKX3pWcjQyNXp0SXBRd2pQamNJeWhuNENINDRNemlpQkpYcU5zX3RKZC1Wek9KdEFSVmcxQzdqZVR1ZXhXdmVOeFNjUElIN0pjSDl4dXI4RXJyWV90QzQ0UFBTR1dPWXI5MnNGRVVsUF94Wld1QW5HNFplajNBc1VfMUJlSktGZ1dzVFFfcy14VGNERmJreTJhQnFNRTVwOGdfRVFpLTNNS3hRTXJHWmxKbFJFYW1IZlBWMXlwSUY3ejEycm8xRUE?oc=5",
+   "source": "Firefighter Close Calls",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-28T13:07:53+00:00"
+  },
+  {
    "title": "Reimagining How Volunteer & Combination Fire Departments Connect With Potential Volunteers",
    "link": "https://www.firehouse.com/careers-education/blog/55419663/reimaging-how-volunteer-combination-fire-departments-connect-with-potential-volunteers",
    "source": "Firehouse",
@@ -318,6 +526,15 @@
    "category": "Training",
    "summary": "For firefighters to succeed in the hard environment\u2014the fireground\u2014they need to have a hard-environment mindset in the soft environment of the firehouse, writes Anthony Avillo.",
    "date": "2026-12-28T10:58:00+00:00"
+  },
+  {
+   "title": "Firefighters in Denver metro area raising money for family of fallen fireman who died of cancer",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNam95ajlJcmNiclgxX1NnR0dzTlpIcTZnM1RzQktFZEVkUDR1alFEVFQxOGI4dUJGRVVEZXV2SnhWclR6OElNaUtUMXpyUDNXeUJNdExzTHljZUU3QlVVMXE4TEltNGdzM0FfV0dFRE1WWDFqcjZYRnlQOFplWFVUQmFqVHlBQW5QY3A5NGxyNlRSemVfcEdwb1hPYTU4TWxWdmVHbWd2Yzl1a1k?oc=5",
+   "source": "CBS News",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-28T01:15:39+00:00"
   },
   {
    "title": "NY Town Reacquires Former Fire Department Building",
@@ -392,15 +609,6 @@
    "date": "2026-12-27T12:24:26+00:00"
   },
   {
-   "title": "Hooks & Hoses: Colby Dodd on Forcible Entry",
-   "link": "https://www.fireengineering.com/firefighting/hooks-hoses-colby-dodd-on-forcible-entry/",
-   "source": "Fire Engineering",
-   "feed": "Fire Engineering",
-   "category": "Training",
-   "summary": "Host Eric Dreiman talks with Colby Dodd about forcible entry, firefighter skill development, and the responsibility instructors have to prepare the next generation. Sponsored by Fire Facilities and The Fire Store.",
-   "date": "2026-12-27T06:12:00+00:00"
-  },
-  {
    "title": "Two Injured When Vehicle Strikes Chesterfield (VA) Fire Apparatus on Christmas Morning",
    "link": "https://www.fireapparatusmagazine.com/fire-apparatus/two-injured-when-vehicle-strikes-chesterfield-va-fire-apparatus-on-christmas-morning/",
    "source": "Fire Apparatus Magazine",
@@ -446,24 +654,6 @@
    "date": "2026-12-26T15:59:52+00:00"
   },
   {
-   "title": "Firefighter Saves Family Trapped in Burning MI Home",
-   "link": "https://www.fireengineering.com/firefighting/firefighter-saves-family-trapped-in-burning-mi-home/",
-   "source": "Fire Engineering",
-   "feed": "Fire Engineering",
-   "category": "Training",
-   "summary": "A Detroit house fire on Christmas morning trapped a family; firefighters rescued four with non-life-threatening smoke inhalation. The cause is under investigation, amid recent regional fire fatalities.",
-   "date": "2026-12-26T15:34:50+00:00"
-  },
-  {
-   "title": "Christmas Day Apartment Fire Displaces About 40 People in CA",
-   "link": "https://www.fireengineering.com/firefighting/christmas-day-apartment-fire-displaces-about-40-people-in-ca/",
-   "source": "Fire Engineering",
-   "feed": "Fire Engineering",
-   "category": "Training",
-   "summary": "A Christmas morning fire in Hemet displaced about 40 residents from eight apartments; no injuries were reported. Investigators found no signs of foul play and have not determined the cause.",
-   "date": "2026-12-26T15:24:07+00:00"
-  },
-  {
    "title": "The Psychology of Command: Fire Service Archetypes and Leadership",
    "link": "https://www.firefighternation.com/fire-leadership/the-psychology-of-command-fire-service-archetypes-and-leadership/",
    "source": "Firefighter Nation",
@@ -491,6 +681,15 @@
    "date": "2026-12-26T10:08:00+00:00"
   },
   {
+   "title": "Fire alarm investigated at Orange County business; no hazards, Ocoee FL",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ0d4cU91OTJqNmtDWFdHY1V1aVpKbWFaZGE4OG0wVFhXb0pYbmFIYTdqNl9ySUJqdU9Xa1VmMzFzaHgwQ0xrcFNYdTk4UmVVR3dIbEdMdUNJMmhJU1hoQnFxbmYyZmVlUDQ1SHhhZHVfNTNTbGRiYzVIZUR5MEdQamFxVHF6blpGd2lQdzdtbTduRGZTZ0h0ZHVCMnlDSWRLNk0tR1R5RVdqbjNGeFVMeTdubjQ?oc=5",
+   "source": "NewsBreak: Local News & Alerts",
+   "feed": "Ocoee / West Orange (news)",
+   "category": "Local",
+   "summary": "",
+   "date": "2026-12-26T01:57:34+00:00"
+  },
+  {
    "title": "Detroit Firefighter Rescues Child, Two Women from Christmas Morning Fire",
    "link": "https://www.firehouse.com/operations-training/video/55427125/detroit-firefighter-rescues-child-two-women-from-christmas-morning-fire",
    "source": "Firehouse",
@@ -500,13 +699,13 @@
    "date": "2026-12-26T00:46:20+00:00"
   },
   {
-   "title": "A Lightning Strike Kills Six and Injures 11 at a Soccer Tournament in South Africa",
-   "link": "https://www.fireengineering.com/firefighting/a-lightning-strike-kills-six-and-injures-11-at-a-soccer-tournament-in-south-africa/",
-   "source": "Fire Engineering",
-   "feed": "Fire Engineering",
-   "category": "Training",
-   "summary": "A lightning strike during a soccer tournament in Limpopo, South Africa, killed six people and injured at least 11, highlighting risks from severe thunderstorms common in the region.",
-   "date": "2026-12-25T16:57:50+00:00"
+   "title": "NW Florida firefighters battle Christmas Eve blaze that begins in fireplace",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNE51YTc1Ym0wUnVsWjhFZ2gzcjBuN0JrdEtmOXJTNEFnVi12MWtma19MMDFYTTZGT1JQY0xmOC1ROGk2YzRveHhTODM2Zzdpb0ljUXJ2TnBxeWNKNVhULXJfaW1Rd2RJN3BnRGpHWnVNcmp3amNuWk1KdWZISTVnV3lzMC1xWHdVOUZpbU9MVVVrYXZmcm5IQUlFbW82Wkd6ektENDhhYlQ4bjdX?oc=5",
+   "source": "FOX10 News",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
+   "summary": "",
+   "date": "2026-12-25T19:53:00+00:00"
   },
   {
    "title": "MT City Council Approves Purchase of Pump Truck, Parking Pegulations, Building Stepbacks",
@@ -563,6 +762,15 @@
    "date": "2026-12-25T12:16:24+00:00"
   },
   {
+   "title": "World's shortest female firefighter works for St. Pete Beach Fire Rescue",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOXZQWFd3dXRDRmtZeEFBWlpVa3hDRGRfcldWZ0M5NTBiOU01eVN6Q1pHdXgxSWZQbDgyNTNaTjVhTFphMzRpdjVaSnNaMkRRMExpRVFfd0lXMkJmZzE4QmpfSl85eGpuSXZtUGJDemxqT3NDUE1pMnZWY0Q1WHJnWXNjT2lDSHp4aVRHVGdDc1lkTFZFSFlJd0tNVVN2QdIBowFBVV95cUxQVGhhTDFCVUlzXzJualM5anUzQkFwZkxjaWdoaFhoR1UyQUtNZ0tjaDhMVmNZcGlzdFB2UXNlODNPeEV5MmFNUGpXT2J2cWN1WEVRT3JNdGwxSkQzT1pLOUdzYlhuXzFhT0VJMkw1dU9DVGJYMGprbmt6YkZVTmVObjdRTjNWVFNjdWM2WEJEZnM0SVhjcUNmZ2c0VGFwc2NrWDBz?oc=5",
+   "source": "FOX 13 Tampa Bay",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
+   "summary": "",
+   "date": "2026-12-25T11:46:43+00:00"
+  },
+  {
    "title": "Video Captures Deadly Collapse of Webb County, TX, Warehouse",
    "link": "https://www.firehouse.com/rescue/technical-rescue/structural-collapse/video/55427122/video-captures-deadly-collapse-of-webb-county-tx-warehouse",
    "source": "Firehouse",
@@ -572,13 +780,13 @@
    "date": "2026-12-25T11:00:00+00:00"
   },
   {
-   "title": "Christmas Tree Honors 343 FDNY Firefighters Killed in 9/11 Attacks",
-   "link": "https://www.firefighternation.com/lifestyle/firefighter-life/christmas-tree-honors-343-fdny-firefighters-killed-in-9-11-attacks/",
-   "source": "Firefighter Nation",
-   "feed": "Firefighter Nation",
-   "category": "News",
-   "summary": "A Christmas tree outside FDNY Engine 10/Ladder 10 in New York honors the 343 firefighters who died in the Sept. 11 attacks, with ornaments showing their photos.",
-   "date": "2026-12-24T15:56:44+00:00"
+   "title": "Emergency Technical Decon Becomes First Fully Verified to the NFPA 1851-2020 Standard ISP Utilizing CO2 Technologies in Its Mission to Reduce Firefighter Occupational Cancer",
+   "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNb1VfUUduNkhyUUlYaVoxYnFuQ0dxb2s1QjhnRi01Y243ak5wMmIyMFZITlU2bVA1b08tVGxzQ1Nub1RDTlFaNDdrQXNhWkgxRFN4QUxvQThoNlVnVS02WFZ2UkpmOFFqb1UwSFdhN1F5c3MwVE1rQzVMdG5fdkc4dG0zWUdMNzRMdWNzaF8wVzBSS1ZwQnVGdUFuYlFwcTdJOEVlamIzTmloVjQ5TmJ5WnFrQ0pJWGtydXgyT1VINFdmQjVxc0VFTlM5c0Z6aUNSejF0VXRqLXV3cG5DVnhuRUJVZ0ZkWUdhZ1BtbGVjZ3ZCTnpnNVJyX2pSUDdTbkxYQ0Jubi03U1RTQVZEM2xrdGVYMlpqYV8tby13MjRsdXUyMkNXQ19fTE55Q0Z6MWFRak9vLTlwVy1mY28xdGlsWDA1SHZYWmJFTGtpbzRJUnFoeE8yNlV0VFhHaWFNMkZ3ZndJem9UcHk?oc=5",
+   "source": "FireRescue1",
+   "feed": "NFPA (news)",
+   "category": "Publications",
+   "summary": "",
+   "date": "2026-12-24T23:52:26+00:00"
   },
   {
    "title": "16 Firefighters Hospitalized from Fire in Anaheim, CA, Business",
@@ -588,15 +796,6 @@
    "category": "News",
    "summary": "The fire was extinguished at an audiovisual technology company, sending Anaheim and Orange County firefighters to the hosptial.",
    "date": "2026-12-24T15:23:04+00:00"
-  },
-  {
-   "title": "Is Your Smartwatch Writing a Second Patient Care Report?",
-   "link": "https://www.jems.com/ems-management/is-your-smartwatch-writing-a-second-patient-care-report/",
-   "source": "JEMS",
-   "feed": "JEMS",
-   "category": "EMS",
-   "summary": "Personal AI wearables can create a patient record your agency doesn\u2019t control and no clinician has signed.",
-   "date": "2026-12-24T13:30:00+00:00"
   },
   {
    "title": "IA Judge Rules Volunteer Department Owns Apparatus for Now in Dispute with City",
@@ -644,13 +843,13 @@
    "date": "2026-12-24T10:44:01+00:00"
   },
   {
-   "title": "Ga. EMS implements up to $400 fee for lift assists, non-emergency calls",
-   "link": "https://www.ems1.com/ems-management/ga-ems-implements-up-to-400-fee-for-lift-assists-non-emergency-calls",
-   "source": "EMS1",
-   "feed": "EMS1",
-   "category": "EMS",
-   "summary": "Chatham EMS CEO says the charge is meant to discourage ambulance misuse that keeps crews from reaching patients in need",
-   "date": "2026-12-23T17:01:32+00:00"
+   "title": "Chicago Fire Department raises more than $520K for families of fallen firefighters and paramedics",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTHZmcUFIWFhLMlYtbFlGMm1pZVdjVTlGMnVqcERoWGsydURJTlRIRmptYmlxSWJZM2xJNi1kQno3RlB4RGNqMHBrYjc5REhRZmRIZHd2Y1JWaHNDS2hwLU1WcE16cVRVa181Z0ZnaW1IVXRwdFduNTd1OUJfdFJ6enlVV2RVSWlhVU9sRFRFdXQ0N3FiLWU4MXg2RWVBTWxKTVVaMjdLUjB4Mldmc29MMmhXWm04blkyV2xJ0gHAAUFVX3lxTFBQY0t6eDFnNEZ2aTYzWWhXQVMtaVVIQmdfaDVtN19tMUIxX29TM09MbXIzV3J2TUd4c0ZWa2t2X1NXaEdORFV4R3l4RGJIc0poN2dYQ213ZEcxeVJyM1NWcmVXZk94ckVHTU1hN2Y0VW5kRTF2dFhpVG51WXpxV3lBN3FLT2Jod3o1eHNXNXVWX3ZSZmplY2FKazZuVWZvMzBmM2t1b2JTNVl3MURNMXl2ZmV4ck1NZUxmRFFQMGZDYw?oc=5",
+   "source": "ABC7 Chicago",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-23T23:30:36+00:00"
   },
   {
    "title": "Firehouse Daily News Roundup - Dec. 23, 2026",
@@ -671,22 +870,13 @@
    "date": "2026-12-23T16:37:25+00:00"
   },
   {
-   "title": "Texas fire chief's demotion followed by city's plan to end department-run EMS",
-   "link": "https://www.ems1.com/fire-ems/texas-fire-chiefs-demotion-followed-by-citys-plan-to-end-department-run-ems",
-   "source": "EMS1",
-   "feed": "EMS1",
-   "category": "EMS",
-   "summary": "The former Mission Fire Department chief says his demotion may have been political retaliation",
-   "date": "2026-12-23T16:06:48+00:00"
-  },
-  {
-   "title": "'Emergency!' actor Marco Lopez dies at 91",
-   "link": "https://www.firerescue1.com/entertainment/emergency-actor-marco-lopez-dies-at-91",
-   "source": "FireRescue1",
-   "feed": "FireRescue1",
-   "category": "News",
-   "summary": "Marco Lopez played a firefighter of the same name on the groundbreaking 1970s series, appearing in 123 episodes",
-   "date": "2026-12-23T15:52:51+00:00"
+   "title": "Peabody Firefighter Remembered 15 Years After Line-Of-Duty Death",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcGNhZFdxTzVkQXlMbHAzZzVnV3VRVjFnX1JTam9KZ1A4WU5mUE41dTB4N2tLU0VuZV9SYkFUdmQwSWJpSll4TmJuLXV0SVhaOVVIdVd5WG1UdFotZ2p5VGVhNHNVRmtSRFlSbTYwcVFrUUlRQzBLaFI3QTdpT24wdXAxS2MtYldzVjZtZWtub2IxMDVVTC1zM0VuY2lFSzNheUcw0gG4AUFVX3lxTFA1S0Zwa3V0N3VGb3NCVHQ1a3owR3VaU3JHT2N0M0pJbzI3c0pJNVg3QmZzeUlLMjlWZjMtLWsxcnQxMGR5M09fLVRFUTZmaExXeTV5NkpILTNzdWRJbWw0UmRtQlE2ejFlWExlZFVhaTI1RkpWSVNWT09hcFFFeHdOaWsxd1pEcGVYVEgwZ1FsRUZWLU41SW91UE14NV9UWHZGRDFXeXpVT2xYS3FxMTM4RGk0THVqZW8?oc=5",
+   "source": "Patch",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-23T16:32:57+00:00"
   },
   {
    "title": "Seattle Firefighters on Santa's Naughty List after Dousing Bonfire at City Celebration",
@@ -725,15 +915,6 @@
    "date": "2026-12-23T14:00:00+00:00"
   },
   {
-   "title": "San Antonio Firefighters Challenged by Aging Fleet, Lack of Spare Rigs",
-   "link": "https://www.firehouse.com/apparatus/video/55426954/san-antonio-firefighters-challenged-by-aging-fleet",
-   "source": "Firehouse",
-   "feed": "Firehouse",
-   "category": "News",
-   "summary": "On several days this year, there were no spare apparatus in San Antonio.",
-   "date": "2026-12-23T13:45:26+00:00"
-  },
-  {
    "title": "CT Fire Academy Rolls Out Mobile Gear Cleaning Unit",
    "link": "https://www.fireapparatusmagazine.com/firefighter-ppe/ct-fire-academy-rolls-out-mobile-gear-cleaning-unit/",
    "source": "Fire Apparatus Magazine",
@@ -741,24 +922,6 @@
    "category": "Apparatus & Gear",
    "summary": "The Connecticut Fire Academy's newest resource is a mobile extraction unit (MEU) to clean PPE in less time and greater amounts than many fire departments can do in-station. The post CT Fire Academy Rolls Out Mobile Gear\u2026",
    "date": "2026-12-23T13:35:37+00:00"
-  },
-  {
-   "title": "Saving Firefighter Lives: Vital Cancer Testing on the Horizon",
-   "link": "https://www.firehouse.com/safety-health/cancer-prevention/article/55416597/saving-firefighter-lives-amazing-cancer-testing-on-the-horizon",
-   "source": "Firehouse",
-   "feed": "Firehouse",
-   "category": "News",
-   "summary": "James Cripps explains how Multi-Cancer Early Detection (MCED) testing likely will detect cancers earlier than they are with today's screening methods, providing the best chance for treatment and survival.",
-   "date": "2026-12-23T13:00:00+00:00"
-  },
-  {
-   "title": "NFPA Modifies Sprinkler Standards Following Deadly Fall River, MA, Blaze",
-   "link": "https://www.firehouse.com/safety-health/news/55426952/nfpa-modifies-sprinkler-standards-following-deadly-fall-river-ma-blaze",
-   "source": "Firehouse",
-   "feed": "Firehouse",
-   "category": "News",
-   "summary": "The changes involve the sprinkler inspections and testing, according to the NFPA Standards Council.",
-   "date": "2026-12-23T12:53:17+00:00"
   },
   {
    "title": "Conversation drivers: 15 fire stories that captured readers\u2019 attention in 2026",
@@ -788,33 +951,6 @@
    "date": "2026-12-22T17:41:10+00:00"
   },
   {
-   "title": "Firehouse Daily News Roundup - Dec. 22, 2026",
-   "link": "https://www.firehouse.com/apparatus/type/pumper/news/55426716/firehouse-daily-news-roundup-dec-22-2026",
-   "source": "Firehouse",
-   "feed": "Firehouse",
-   "category": "News",
-   "summary": "Among the stories involving the fire and rescue service today include new indictments against a former Ohio assistant chief, a pumper crash in Rhode Island and a New Jersey fire department suspending operations to focus\u2026",
-   "date": "2026-12-22T14:34:11+00:00"
-  },
-  {
-   "title": "After Three Years, Los Angeles Reservoir is Full",
-   "link": "https://www.firehouse.com/operations-training/wildland/news/55426728/after-three-years-los-angeles-reservoir-is-full",
-   "source": "Firehouse",
-   "feed": "Firehouse",
-   "category": "News",
-   "summary": "The reservoir sat empty as the Palisades fire tore through the area, killing 12 and destroying thousands of houses.",
-   "date": "2026-12-22T13:42:20+00:00"
-  },
-  {
-   "title": "Man Rescued from Silo in Painesville Township, OH",
-   "link": "https://www.firehouse.com/rescue/rope/video/55426721/man-rescued-from-silo-in-painesville-township-oh",
-   "source": "Firehouse",
-   "feed": "Firehouse",
-   "category": "News",
-   "summary": "The nine-hour rescue was a team effort by Painesville firefighters and the Lake County Technical Rescue Task Force.",
-   "date": "2026-12-22T13:03:08+00:00"
-  },
-  {
    "title": "3 dead, 2 seriously hurt after three-vehicle crash on Edgewater Drive in Orange County",
    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc3pJZXpFNmZpT2Q1OElSU3N3QS1SdVQxZ2toUk5ZX1FlWXJfazR6TnQwUVlneXUtZVJrWFVnTVpsLWY2bHhyclhmYU8yd3pGOEVzMU1MNzc1ZVpvRk1tNVRvajYyMUtTV3QwaDVISHM5aUF5Qi1tUEhKcGo5WEROZUUxZVhkU0s1N29DcEFjeTMyUU5lMHJjVGlFQlc5TUtnM25hcGVLTklBYVJMUmJKUDhqNzBlSVd6TGpWLVRObW9FUmlRV0xndXQxUThzM0EySDRjMmhB0gHqAUFVX3lxTE4ySWZienBFUW80UW1QbmRuUUg4RGJkaVpiVGZfeWZSTzBYYUFqVDl3QWlkei1ha2JLMkhTNU1FYlU0ZXJtTUlTT2RFc1BudGI4QWZtU3I3WGZ5eDBlUWpUUkJPRm92alNfQVc0MFB2a1pkUDZ5Mk9lQl9HTWhETF85RE43Y0JCUWU3QzBCbk91c251VVQ2cGxGalI1MVAzYlRDbHhEZElkOVNmRzYwMndzV0xwaHkzZ2M4YUxtQ0xhNVphUG0xWGtPdXB6dWFoSnNCR1hpZEtoazdTRG5SM05JS0ZuWW9KYU1rdw?oc=5",
    "source": "WFTV",
@@ -822,6 +958,15 @@
    "category": "Local",
    "summary": "",
    "date": "2026-12-22T12:30:06+00:00"
+  },
+  {
+   "title": "Hundreds gather to honor East Lyme firefighter after line-of-duty death",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRWhfVk5yemJCbEVzZVlWQk4tUDlFd2RMSVVEbmJ5QkkwWi11NXVPY0NSNm85MTdCaVRTUnd3cU5hY1Z3NFdNTEFncUwxeFlDZWgtTEFQYzJ2dkVYZG5TejQyejVqQ0FHU1BzRTRSdWRmSy1McnZvTGNPOVp1U1N4cjEzZmx5OVVfci0zQjJFd1ByLXNpWmp0ck9iWWpJVkI1T3pmb1lIWjF5bDNpX2xoVTZHekJ0eTQwbXRVdUMtSHhEREFqVXR0MzNXNkdWUFhLeUhNNHpaeXpOcTVNWnFBdTI4eERSNHdGZmFtRW9NOFo1WFNTTjNuaThUOHdCUQ?oc=5",
+   "source": "fox61.com",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-21T22:19:00+00:00"
   },
   {
    "title": "NFPA Issues Amendments to Fire Sprinkler Standard",
@@ -849,24 +994,6 @@
    "category": "EMS",
    "summary": "After years of boxing up the difficult calls, I finally found strength in letting others help",
    "date": "2026-12-21T16:03:23+00:00"
-  },
-  {
-   "title": "Why fire/EMS belongs at the healthcare coalition table",
-   "link": "https://www.ems1.com/community-paramedicine/why-fire-ems-belongs-at-the-healthcare-coalition-table",
-   "source": "EMS1",
-   "feed": "EMS1",
-   "category": "EMS",
-   "summary": "Relationships built during exercises often become the foundation for successful disaster response later",
-   "date": "2026-12-21T15:14:33+00:00"
-  },
-  {
-   "title": "CMS is turning up the heat on fraud and abuse",
-   "link": "https://www.firerescue1.com/legislation-funding/cms-is-turning-up-the-heat-on-fraud-and-abuse",
-   "source": "FireRescue1",
-   "feed": "FireRescue1",
-   "category": "News",
-   "summary": "The proposed CRUSH rule signals a stronger federal focus on healthcare program integrity, making proactive billing compliance and independent claims reviews increasingly important",
-   "date": "2026-12-21T15:02:18+00:00"
   },
   {
    "title": "Will they still show up?",
@@ -968,13 +1095,13 @@
    "date": "2026-12-16T17:13:00+00:00"
   },
   {
-   "title": "FIREFIGHTER HISTORY - FIREFIGHTER DIES AFTER BECOMING DISORIENTED WHILE SEARCHING FOR FIRE IN FURNITURE WAREHOUSE - MANHATTAN, NEW YORK - DECEMBER 16, 2003 - NIOSH FIREFIGHTER FATALITY REPORT F2004-04 | Fir",
-   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNREZNaHJzWWVLR29EVU5JeUlwMXRRVk1VdEotd1Z0TWhGQlNqenFGT1ZmZWdzZFZaejRvSmVfUDNkLUswdnVRaW85dTU2bUgwanJXUXdUczB5SzUydnhLUWdlenFKMXdxeUJVdmh4czI1a0RJaG5kVW5vYkFxa1VKLU5VeDl3cU5oYWhNZ29UVExaX0pncUhPQmltQmNJREMyRGMwSnBOMGhRa1N6YjRTQ3h6b01DbG1YUXh1ci1xWGJiV1ZQT0hvRVo0aFFQMmtlc21xZWdFYWVZSE9UYUNnbXcydDAyTjJFWHVsclZmODltRDJvdElxY1I2a0toMWR5MTJzV3NHT092Qjd6Mmg3cS01OVV2QTc1YUktU0hxSFBLblpTazY1TmxtUnpSeUhyS3RJbV9oY0p4WjJQYmpjNUs5ZHNiYk1HUDRsUEVR?oc=5",
-   "source": "Firefighter Close Calls",
-   "feed": "NIOSH Fatality Reports (news)",
-   "category": "LODD",
+   "title": "Heated Martin County meeting over fire rescue funding sparks debate about potential layoffs and new tax",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQdjF1elZ6VC1waDFwRGwxQmtwQ2VkdnFHWE5LQkMtd2FRR2t4bW9abDMyT09lWEZSN2hNcmRaQzJqLVdHMElKLXpIdEVZelI2NUVHbDZUOVdCN2lvaFZncjhFdXgxcGZUQkFlMHB2ZGxpdzBzVExhbXhzaFlGMWdkUzBNdXEtWGJhS3FfZG1lZWRsNHdIMm9keHg1T19nUHJFOWFkbFo2RHpwLVdEZ2JuWGpLWjVuRVdSdjdzOTAwVXRVRE5oYVJBNkhtdG9pOUo4RzBVNkk4RzBqb2Exc1JJZ1BoOFZhbUNxUU41bHFhMk9sdk9LNU9MMQ?oc=5",
+   "source": "WPTV",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
    "summary": "",
-   "date": "2026-12-16T14:35:38+00:00"
+   "date": "2026-12-16T08:00:00+00:00"
   },
   {
    "title": "8 holiday safety tips",
@@ -993,6 +1120,78 @@
    "category": "News",
    "summary": "Three people hurt in two-alarm fire in Rutledge The post Drone video from Pennsylvania house fire appeared first on Statter911 .",
    "date": "2026-12-15T12:19:06+00:00"
+  },
+  {
+   "title": "Current Priorities and Future Directions for Firefighter Health and Wellness",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWHRXQlJ3LVpNRE9DSF9NLW1CM2I2dnhTUzliUUljcHNRaWkwMnUtTmZ5SFI2NmhpMHZBMVIxQXBUeFRWMkVHRDRFV2w2d05WeGl6d2pIX2VhakZvMzRSeFd4LTV6RWNVUFp1R00yMEw0UHZrVEhVdkdrYVFFQ2Y4RmNabmtFWUlPWGVtRTZEMTBEY0RDOUlqaWVENE9WOVZvTl9sZFpRcWIyS3NTc0NBUFhJbFRhQi1TZzdHaFBNNW5zeVdSbktGNEY4UTZUZXRCaUluZ3NlQ1g?oc=5",
+   "source": "Fire Engineering",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-15T08:00:00+00:00"
+  },
+  {
+   "title": "Miami Valley Fire District announces line-of-duty death of firefighter/paramedic",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbHU4UUZGd2JmLTl1RmFZYmFxVGhjSlBGcUVWczVNb1pfMFd2XzJUTVFWLVdyNlluWm1yUjhEekVORzVQLTRxZXVQcHVLXy1KNlIzaW4tMm9TTXVVMllydmE5VThGN1Nxdy15NlFpcTd4OGxsR09Ld2hqX3BuRjhBdUM2UGJjUmxvXzhjTGx5UXM2MmJ1RmRZMXRCVDdkRllLaHVrOVBGRGhVRU5DWVp3TFoxOUVWUng0VXM2NnhRcHJKR3oyNnRjTjdRSmFNOHc3NUHSAeYBQVVfeXFMT1lkS3VtdDJtWVRabVRXZnViLVFWbUhwaTB4ajlpNTduRWpUb19mQ3AtVHNQZEFNRUZkX2pvYk4tbndXaEFIVTZ3RTB2bFVjdFd4RGlMQjM2NG1uUHdpLTlpQVZnSlgzd2tPWmtDd1N5akpGX2xQdGZCZThuWWdKbUh2bGIyVFNoR3BWb2Jla1FTMGNJV2NUZUI4ekc0djRkSVJhVUstM19qVkk1VDNSbVZaQnJLY3RqMmRMQ1BFWUpOcWxQRDFoeTgxR3drNzlwaENNVUxETVFFVlBLRGRlTnRudGFzYkE?oc=5",
+   "source": "WHIO TV",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-15T08:00:00+00:00"
+  },
+  {
+   "title": "Death of Connecticut firefighter in line of duty 'pending further studies,' officials say",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ18xYWQ2d1VhcF9TdnhfLWxXcHhYOEMzMW02cFhsQUJWVkh5a2VYaFUwblJWcFV0M0NMY3hxd0pBVGVZb2Q1MVMzaUJBcFprRUNlQ3lxMEp4ZERHVlNOUFBseWdDc21seDJ3Zk5sSDVGV3hJQU0wNmo4b0twR0ktdzZtWTNNb3RfbUU1eXlfZXNUbk1fZFRYZzNqUHpTMW1W?oc=5",
+   "source": "CT Insider",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-14T08:00:00+00:00"
+  },
+  {
+   "title": "Norwich's first Black woman firefighter honored after line-of-duty cancer death",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRXVyUGlVVFRkc3JzcEhCZk10bDZfUzYwUWZMX0U4LUtnLS1aX1NuSzdvT21zbTQtV2UtV25TYVZWN1g1Tm9kU2piTnRQUElZTVhwWkljcGJVdTJJOHI2TTN2dHU5cWt5ZnZiY2JhN2JHQnY1R0c0ZDRjNnl5NF8wcDRNU3pLQUZhWFF3aVVtQXpMWkJuX3lpM2xKYU1uanpQd0dOSnNFNnl4WmJLNXpuQThBRTFnUGo0ckVVSkozczVBRDBFd0YtNWRfVTd2MXVabUdGWktDbDdPYm1iS3dkNGxzSldUWEhRYU1xbFRLb2dxVFg2b2pVWWljOEJQaHhDUEo5SXZNaHljM3M1?oc=5",
+   "source": "fox61.com",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-14T03:55:00+00:00"
+  },
+  {
+   "title": "East Lyme firefighter dies in line of duty",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONG1oSkxYZXhYbUVTalIyN2ZnMWpkbUd4dXlNNndPc2htdExGZ3RnTzI1alFMWjlhd2tNNUJZRlN1TWlFS1BnYkpKdkpPck5pVzNobjg0bGhIRnQ4d2hJMXh4eGRBSVplek5pX2NjZy1rR0t4eUZBZ0xTTjVVT1ZvUEltdUdIMDFSdnhYeW9iMUFCUTdKZDJvclBOS2FHcWF5NDBWeTNmTlhIMzlNTjAzdUxITDhWbnJDTDFmcWRyaV9zUHFQcDVPZFI3UEZKUWU4Zk8tdGVTNjFjdw?oc=5",
+   "source": "fox61.com",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-13T08:00:00+00:00"
+  },
+  {
+   "title": "East Lyme Firefighter Dies In Line Of Duty, Mourned By Many",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVlVGU1UtUno1NnBENmxJYTFwVjItTWhQRWJFTlNHNjJDUjliWVNVX24wOGxBSEpldlBoQWdpREgwM2ltNGo1TnJHd25GdFh6c1pXV0NkOTlfSEpjRkVwdnRKOUFnTkt1Xzk3cTNxanBxVVdCV3p1Y2c3VF81TkxGdFFzb0h4ejdWQVJpZ3YtY3VwQQ?oc=5",
+   "source": "Patch",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-13T08:00:00+00:00"
+  },
+  {
+   "title": "'His loss is deeply felt': East Lyme firefighter dies in line of duty: Officials",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeGo0YUJLQjRJbU1aVDU0RE5Sb01KaXFMRzA4d2IzZEpxVVhtb25Tc2lCV0NYanZ4bWE4OHlybVhQOFlNMnI1VEpqNkpVejlxV1ZUUUwzeUh1d2hBZElnUkIwN3EzM1RzRDNpdGlLZmx4UzRtd1NUUGpxT3VHMk9PblhTVXoxQjVvMXVBNHR5MWczMi1jSjZYNVQyVU0zQmJqbTVaSWNB?oc=5",
+   "source": "CT Insider",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-13T08:00:00+00:00"
+  },
+  {
+   "title": "Walton County firefighters battle blaze in Paxton",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSlNNUW5mYnl6WEpvYlo4cjk5M3lnV2VfNHRBcmVPLXRuZTl1bVpOSVNiLVcwbW8zRkEzVDlhWlNPTXlfNjBQbnpvRFUxanBiN1JrdmJJeFRkM0hJMEZVUlFTZjZYZ29mYXFjN0t4TXljLVpuNWdiT3J5ZXpuakZFS0tObjlyVHVkTXc?oc=5",
+   "source": "FOX10 News",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
+   "summary": "",
+   "date": "2026-12-13T08:00:00+00:00"
   },
   {
    "title": "Cocoa Firefighters Association issues unanimous vote of no confidence in fire chief",
@@ -1040,6 +1239,15 @@
    "date": "2026-12-11T08:00:00+00:00"
   },
   {
+   "title": "City responds after Cocoa firefighters union issues vote of no confidence in chief",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeVhMUnhSNHRlNS1mRXgxQTN3akI0TUdDazV5ZXNMbnRKaENZTGRldU5yamZRcEJ6RWtGdXhCTzRlQ1J1dDhCcU9zVm1hel8yVC04cUNHZU5QbnJwaXBzRm93dS1QMEx4c2d5S2RkR1hiUEJ0VkMwNlVSbWx1bzB6OElrdldCOW5HWlowNA?oc=5",
+   "source": "WESH",
+   "feed": "Central FL fire unions (news)",
+   "category": "Union",
+   "summary": "",
+   "date": "2026-12-11T08:00:00+00:00"
+  },
+  {
    "title": "Watch Ocoee Fire Department spreads holiday cheer - FOX LOCAL Orlando",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzJlSUNXb3NmTlc3LUIxc0wyRXVmbVlocGh6dlM0UERqX3UycThJbXhGRHFnZ3JvTlgtbFNHR0ZsaEtTZE5FOWhObmxJS1hxWWJGTDJzRG9ibU5McG1UN1hVeW9LU0tJd3dhejZldFdHczNVaUJGM3ljQkZ1SEdrSURQR3Ixcm1BOHEwVnMtd3VHbGtiRFJ5TUR2WQ?oc=5",
    "source": "FOX One",
@@ -1047,24 +1255,6 @@
    "category": "Local",
    "summary": "",
    "date": "2026-12-11T05:18:53+00:00"
-  },
-  {
-   "title": "Better instructors, better learners: How to improve training",
-   "link": "https://www.firerescue1.com/firefighter-training/better-instructors-better-learners-how-to-improve-training",
-   "source": "FireRescue1",
-   "feed": "FireRescue1",
-   "category": "News",
-   "summary": "Captain Berlin Maza explains why instructing is a skill you have to practice \u2014 and how to build a classroom where learners can do their part, too",
-   "date": "2026-12-10T14:49:35+00:00"
-  },
-  {
-   "title": "F2026-12 DC: Firefighter seriously injured after being struck and run over by tractor-drawn aerial \u2013 District of Columbia",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVXlieDJMcDBTWkRkM3QtUzItNmc3R3d1dGVRRnpGUXNtcXlmZG8tckFvb2VjNjhIdU1CSXh6LXFvRDlTNHBkbnQ0bGJ2QmtqMWxmNzdzd0t1YTFQZnlaMm9sT19uTkVnb2ZxYUV3STM4Z3FwcUt1UEd5LWpBTExnM1NYZi1JQXBzZGVpVkxlVHNjSXgyVE5QVkcyY2UxZkxYNlVTTGF2eGY4RElXQ1k2aTJ6cXp5a0IwakVpSGlmV3BFdFpra1hMYmpQTHVuQVpzTXVvSVBJOXhoSmw1aUY2Ym1JSDVQNWdxMlFneGxB?oc=5",
-   "source": "Firefighter Close Calls",
-   "feed": "NIOSH Fatality Reports (news)",
-   "category": "LODD",
-   "summary": "",
-   "date": "2026-12-10T13:58:20+00:00"
   },
   {
    "title": "UL Research Institutes' Fire Safety Research Institute Releases Film About the Lahaina Wildfires",
@@ -1076,6 +1266,33 @@
    "date": "2026-12-10T08:00:00+00:00"
   },
   {
+   "title": "F2026-12 DC: Firefighter seriously injured after being struck and run over by tractor-drawn aerial \u2013 District of Columbia",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVXlieDJMcDBTWkRkM3QtUzItNmc3R3d1dGVRRnpGUXNtcXlmZG8tckFvb2VjNjhIdU1CSXh6LXFvRDlTNHBkbnQ0bGJ2QmtqMWxmNzdzd0t1YTFQZnlaMm9sT19uTkVnb2ZxYUV3STM4Z3FwcUt1UEd5LWpBTExnM1NYZi1JQXBzZGVpVkxlVHNjSXgyVE5QVkcyY2UxZkxYNlVTTGF2eGY4RElXQ1k2aTJ6cXp5a0IwakVpSGlmV3BFdFpra1hMYmpQTHVuQVpzTXVvSVBJOXhoSmw1aUY2Ym1JSDVQNWdxMlFneGxB?oc=5",
+   "source": "Firefighter Close Calls",
+   "feed": "NIOSH Fatality Reports (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-10T08:00:00+00:00"
+  },
+  {
+   "title": "Florida Fire Chief Warns Amendment 3 Fallout Could Reach Beyond State",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNLTgtQ3pCQTdXbl93bVZQNTN2QXhDWmxMeWFRZE9MdnpIZ0x2MVVoWmQ3a0loc3RTT283VVVXLVZhVWhOb01QOGNsZVJpYWRRTF9VZXlsdDBBWV9XV0tveFl6VmI2aWNGRjRJN0ItVm1PbkNvYlU0YUpkajJCRnVhRlhweVRodHFKbnVNNU82UVF0UndCVk5fMUxSOF9adFV1RWRRR1N3?oc=5",
+   "source": "Newsweek",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
+   "summary": "",
+   "date": "2026-12-10T08:00:00+00:00"
+  },
+  {
+   "title": "Florida counties look at new fees to pay for firefighters, parks",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZ0hUQmdUaG9iMS1nT1o0aktZRWN1OHhuMWNTandsN0xUNkVaa09Qc2FfN202cnQxcFJQZlJ0RmhJQUhHYVFuX04xWmNJZTBmSERXVzFIelBjZEFEOXJQSVVvZGpUNGV4LURrRHltRDFMVXNqaTA5cUVVN2d1SEt1OEdkZ3FvaGM?oc=5",
+   "source": "Tampa Bay Times",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
+   "summary": "",
+   "date": "2026-12-10T08:00:00+00:00"
+  },
+  {
    "title": "The mocktail movement: Why going alcohol-free is the new festive trend",
    "link": "https://www.ems1.com/off-duty/the-mocktail-movement-why-going-alcohol-free-is-the-new-festive-trend",
    "source": "EMS1",
@@ -1083,6 +1300,24 @@
    "category": "EMS",
    "summary": "For first responders, mocktails offer a way to join in the festivities while staying sharp and ready for any call",
    "date": "2026-12-09T17:53:00+00:00"
+  },
+  {
+   "title": "Fla.'s Amendment 3: What the property tax change means for fire departments",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR0lFRzA4VE45SWV0ckpsNlFjU2ZNYXNyNGNMSWU2ano5NmgwUWxYUFBsTnFZald6TUV2Wjd5QmJ5LTU3TllkZ21iemdfQ01CQzFVUkNHeEhhcjVSLS1ZTFgtUDlkNFZWNUdoRUMyVXNYejFmM0NyRzNGeE9ma05QbUVnLTJjc0EwUmxFaWxucHBUN01LczlIU0ZuMEhoOU53SjREOGxKcjFmSzF1RUVKZWQxejB3aXFUQXp1N0tR?oc=5",
+   "source": "FireRescue1",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
+   "summary": "",
+   "date": "2026-12-09T08:00:00+00:00"
+  },
+  {
+   "title": "Crash involving Orange County ambulance under investigation",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcUNKUC1HZk5tSFNkQjhZTGpaTW1UX2RHMkhwRDdYODNUd0V5TWtSQWpLSVlFbDF3RGJLQmM4MF9KOWNEaGpnZDNUUHB3M3hzOVA4Q19TNkhwajlZaHdpcm05ZVBsaXRyWHNDNUItSXRoeFZEMVRocWUzZ0hPSHlscG15b1V5eTR4TEY3bVVYYlZyV1NsUlZyTVhPNmxCZmVIU055Ml8ybXRlb2h3ek9mYmZMa296RDBUM1RSeNIB0AFBVV95cUxQQS1GTWhaM2FxV3hpblVteUk0NUJtcDM4LU5NXzJZWjIxeEZIZ002WkdrRDloSlV2bHN5eTFGUEVGOW5CSk9LV1RFbExyYV9scjQ2MUh4dTNENXV1RFJLR1JlRXlDXzNELXRTT1VvQ3BERWhxY0RVeUlVUzMxTUUtZ1hWZHdvRk9WdEtQek9aRXlvU1AxMnY1Ty00QTliVllOdmhUdHdhenlsanBZV0ZpbTd1dDViVlY4YUZXc1hZSUVyMzBhd1ZVeVh3X3FBVTgz?oc=5",
+   "source": "WFTV",
+   "feed": "Orange County Fire Rescue (news)",
+   "category": "Local",
+   "summary": "",
+   "date": "2026-12-09T08:00:00+00:00"
   },
   {
    "title": "The definitive firehouse holiday movie rankings",
@@ -1101,6 +1336,24 @@
    "category": "News",
    "summary": "The unpredictability of the job can make celebrating the holidays a logistical nightmare; here are some unique ways to stay connected",
    "date": "2026-12-08T22:26:00+00:00"
+  },
+  {
+   "title": "LODD: N.Y. firefighter suffers brain aneurysm after brush fire",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2QtcEs2NjJTWllSaXQzVk13dVZ4bTRiX0dJQmtINzVvek1MTWprbk1Rcm1Ebnk2b1RleFZqSndIelJXQ2xrUzBVSU92bFZvWEUzZmZiS1ZqVHF6bEFtSUMyeGwycWloalR6WGktT1g3aXJ0U2NLSUV6VjNWTFF6a1BGSjRPQWdhS1k2WG5uRmpHT2lhVlNsM3ZEZEpkaDhGU3hPYTI2ZldtZTZ1R1dYRnlR?oc=5",
+   "source": "FireRescue1",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-08T08:00:00+00:00"
+  },
+  {
+   "title": "Florida Fire Chief Trashes Plans To Consolidate 17 Services Over Amendment 3",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0JGRGllQXFtNHZMMkxHTktYamNIWkRUWkxUdHFpeGF2SjFoa2hLQ2xkZTAwbDdCalFYN3g1Wnphajlsd2NKSVgweGFNZW1HTUhEOEVPdi1yMW50aU9EdUIySWZQLXhnVW9EYTBCOW5taWU3M0tUbkt3a2YzQW5rSUlKRUdJeC1wODF4MkJLSlJPNkdKVGhDUmtWVWtTeEpHU1R5d3pUbVhXaXZhNENZ?oc=5",
+   "source": "Newsweek",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
+   "summary": "",
+   "date": "2026-12-08T08:00:00+00:00"
   },
   {
    "title": "OPERATION SANTA: Riding along on Santa's sleigh in Ocoee",
@@ -1148,6 +1401,15 @@
    "date": "2026-12-07T08:00:00+00:00"
   },
   {
+   "title": "Firefighters extinguish RV fire at Marion County campground",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTktHZ2M5bmx5UGN6S2d5RzIyTGJEb0tfMjlfMExnMmgxaFc3WjBBSDJxZUNUN2NXOUp5a0pPLTBEZjBCLWxlZ3ZOVTlVb3A5WVdNeHVkMWFKMGtfUW1fWU1ZZEZrc2ZpWWdlaUkydWlnT3lYUDgwR0MwR0lzamM1THh2TDZmMURkei1UNEc4SXd1WE3SAacBQVVfeXFMTXdzME16Q3FhUC02SEZNMXhJY1pIVy1UOUwzRWxNT1Jpd3FLT1VFdFU2dEtQNjRxQzNSRHg5c3ZIWTRZeGdKU3IzTDhCVllPS3BsWkZRZzRUMFNibGhlR1VFZ2Ezb0pRR21kMVFiNXFfNkVHWk1wVkxTb1BSdDNST3ZIQUIwXzF0OG5fcnhGb1FUNGYwSFlrS0R4RjI1X3ViYmwxb2RFNWs?oc=5",
+   "source": "WCJB | TV20",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
+   "summary": "",
+   "date": "2026-12-05T08:00:00+00:00"
+  },
+  {
    "title": "Who can do what? Rewriting the National EMS Scope of Practice",
    "link": "https://www.ems1.com/ems-one-stop/who-can-do-what-rewriting-the-national-ems-scope-of-practice",
    "source": "EMS1",
@@ -1155,6 +1417,24 @@
    "category": "EMS",
    "summary": "Blood, AI, MIH and beyond: Why every clinician should have a voice in rewriting the EMS rulebook",
    "date": "2026-12-04T14:39:13+00:00"
+  },
+  {
+   "title": "Confusion, Lack of Urgency Factors at Scene where North Royalton, OH, Firefighter Killed",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ2FqMTdsQkhnSWlNdkJBdHU3ZHZuaUstYzR5Y0xHQ1hUNnlMd3BuaGdZUGlXdzEwQ05ySDFtZk1WeDktVEhWSktTalBzNllZc2hmUVJCUDA0cDFlZGZmZGtCT3o3Ml9VSHJyendYQm1icGk5aFBGZ08xaGtPUUVFdkN6bGlMZjRlRUxjTG91WndPbEpucWx3d2tuVEtXQlQ2LUtwM0RabW1LZXdJNHkzN01IRjZhZ2Q5QTVXZ1NoMi1xR1JzY2c?oc=5",
+   "source": "Firehouse.com",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-04T08:00:00+00:00"
+  },
+  {
+   "title": "Chief Files Lawsuit re: LODD-One of Several, Ohio Firefighter LODD Update \u201cConfusion\u201d (The Secret List)",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd3lTelZCVW9ocURxSzR5cURNTzBpaW0wYTNvRmxZbkFoQm1wVmpVdHpCS05fazJZWTRycUQ3Mjczd0Y2bVVnU25NSjZ1N3I3dVBSWVFXSXlUXzc5dmpMTC04NTlkNDJUV05yTndVMXdzWE8wTlRTWkdBMlZZR2FXR2htNHVUSnVJTUJSenpWN25LYnljUmRIY21EVlFvS1MzN3ZwT2Y0cmctVzg5OElrbnh6SXJEaTZkc0JDVGJCZ1FkeUJlWk1vdmxUaW4tQ2FzaGc?oc=5",
+   "source": "Firefighter Close Calls",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-04T08:00:00+00:00"
   },
   {
    "title": "FIRE LIEUTENANT KILLED IN FLOOR COLLAPSE DURING RESIDENTIAL FIRE - ROCK FALLS, ILLINOIS - DECEMBER 3, 2021 - ILLINOIS OSHA REPORT #1568109 & NIOSH FIREFIGHTER FATALITY REPORT F2022-09",
@@ -1166,6 +1446,15 @@
    "date": "2026-12-03T14:06:32+00:00"
   },
   {
+   "title": "FL Firefighters Rescue Three Workers Trapped by Water Main Break",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPb3k5bEdOVXR3YTJNWDdCeVEzTVNKMXBLTWJuXzVucmcxVHJ2ZzJ2bnJpd0ZsTGVjeF9qVE5oV2ZYdXczYWlzdFhrd3BFRlZTeHpuTWVQUUttZmZjSk1kcWF4Ul9KN3JBcVJmb1V0cHZFSEIwQUxvSE4zbEh6TmZFOW1rdWlza0l4Mm9mdGpHQ2RtMzdtbWdiOTdib3NySFoydXY5eHFvdjd4OXYwVVRxaERvbTFXT3NwRWF3STVjY1d2bURGUlYtWTA0WjJzeUs2b0E?oc=5",
+   "source": "Fire Engineering",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
+   "summary": "",
+   "date": "2026-12-03T08:00:00+00:00"
+  },
+  {
    "title": "Orange County mobile home fire kills 4 pets",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdGNKb3dHdkZSQXJ6R3UycWNzTkhfTnZybHliWTZyTTRPRTc1c2IwdUU3ZlZQbGZJSzZzUDJOd1AybmpZM1NJSERnalpOVV9KZ1JYQTV6akZNRW1NOTdDdW0xU2tqVUIwbEMxOXBpVklQclBJZHo3em1wVWRGTFJEcGJBcU05RkZhajZQU2p2VFRGZERsMGlma3kycw?oc=5",
    "source": "WKMG",
@@ -1175,8 +1464,44 @@
    "date": "2026-12-03T08:00:00+00:00"
   },
   {
+   "title": "Fla. fire lieutenant dies after medical emergency on duty",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVElDdkVsQ0U3Ukg3a241dkhuOGpYVFl1MjdDNW5Sd2s5eWdXXzVpV3JkWjVZRGZXZVRqaUpET1NiYUxsLVJLemIzMU5HaXVTQ3hSaWdQcGs4RHJGTW1iWjFTT2NlQ0NldUltNFNmSGk1T19IOW5DYUNEWDdBdnlCWEZiOTFLRjRyRC1NR0s0SjBCVXI3d3Blb3h6dTlwRFdoVmt1RGNUVXFkQTVl?oc=5",
+   "source": "FireRescue1",
+   "feed": "Line of Duty Deaths (news)",
+   "category": "LODD",
+   "summary": "",
+   "date": "2026-12-02T08:00:00+00:00"
+  },
+  {
+   "title": "Escambia County Fire Rescue opens firefighter, cadet applications before required physical test",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNY2RMaDEzV1ljOXNiQVZ3Qjlud0ZYdzNGVlFFZFphYXFTTkZRU3NaXzlzdkIzVnI0X0lBS0Q1VnVxaVp6MUs0Q2pScjVLcVhmYXBUY3M2ZFRDVDVwVFVSTzdOcE02MmhleTFnV2lqV2VXZi15STd0TUVhUjhnYmtyLWYyRTh5eEpTcllUWU9RR2NrUHJLbTNvU1FOMTRvaDUxaFUwN0FXMDR3VHZsQ1AwSEEtNURqYTF1Mk1ObjREUWFSYnMxS0c2Y0JMakFPS0FQWWlwRDZIN21WUTh5d0k1eEJJck_SAeoBQVVfeXFMUFkxbWE5MzVMdlJFaWlOSmo1ZDBpeG44NmJyLVE5elpSdWhGNUhaNkVfdjZqQjZVMk9KQS1MaTRpbHdmMTFNZjF4dnppMG9IbVVGMGdBTm92ZTcwUmJwS1daUy1oaXZWSU5SanZqQjFTNjBhVUlMd1lqU1pBMEtCUVQ1SGR1SjBqTnNJZUxpWEtKd0g2RWthdVpzd09wdF8waUIxNWtaYjlVS0tkYktaMTBSb1lhTk5mWDZ5b2Z6ZzNzc2dFRzR6WG9oNmRzRV9UYnhCRlptWUptakFZaEZjYnp1ZXlCVVRyNlNB?oc=5",
+   "source": "WKRG",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
+   "summary": "",
+   "date": "2026-12-02T08:00:00+00:00"
+  },
+  {
+   "title": "Apopka mulch fire could force SR-429 closure tonight as crews battle stubborn flames",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRkFxZEZFWm1ZOEhwWTVTSjVlZlBsQzR5WlcwenF1NHd3VTlzWEVkQldic0RNZUF1cWhZZTN2TklPTUM2bXg5cXk2ZGJEeW5rVm9ETTVCcHpPdy1LLTc4RnVpb3JJeWROZlJvalVVUkNLenBWc1R3dTdadVVZaExyOGNRZEIxX2R2ZjZLd3dpbGdJbHpnRHhQSEhVRnRlQTN4N3g5cng5cVZ0c0FabllXXzIwTTNGXzlUSkR2aVkwZGhRdzI3YV9obWd3VjVFUk5JRHc?oc=5",
+   "source": "WKMG",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
+   "summary": "",
+   "date": "2026-12-02T08:00:00+00:00"
+  },
+  {
    "title": "West Haas Road in Apopka closes due to large brush fires",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQenEzaFcybm5sWTdOU19SRkFMVEJlRi1COEZKenptRFBpUE5LdmV0clVYbW5OQ2ZPaGJkc2Z6eUZCNUFUUThMT19vbDlwajhHTzlXSEFJR1doNUFGUTN6VzF3WjBvd3dSMFc4MUNaUnJ6QVVQNjlYaXl1VGFkVUlITV83T1ZadWZ5b3ZHNHU3TGd0S3NqUG1hNnJKYVJFMlVKcnhaUmE4eGF5c1FEODFr0gHDAUFVX3lxTE14T0hDMDI4SFRMQlJoaG53R3BJRmdVUXdZOWF4dy1wWlNwZ3hLZnNFQkZxU1NUMFdlZlZZbmJNZXZpTkNhQzhrX3FDMmItY2FVQmxodEJLWjFaZzZqYlJPU3dsbjIxMm56T19Ud3VuSzNRSXBQQzUzYkdQOU1HLWF0endUVFRJNnp0MGxVVlRMRWprQk51ZjVnejVvY09Bbk1KUnJLcjJocXVlcmlTd1NvUEI5dVh5MXhJS28yb0pnSm90TQ?oc=5",
+   "source": "WFTV",
+   "feed": "Orange County Fire Rescue (news)",
+   "category": "Local",
+   "summary": "",
+   "date": "2026-12-02T08:00:00+00:00"
+  },
+  {
+   "title": "Smoke advisory issued as crews battle massive wood and brush fire in Apopka",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRGk0RmF1ZEFGOUVNenNFWF9MUXNabDV2MFVCUWs1NXUzbWx1X2Qta3g1cTRodlVrSDd3OGprdm8tSmhrVkczRnB3N2JqZUJ4cFV1aGttNVdjc2xZSHZUaTBnby04aXlhdnhTSUl6WVNudGVIUHI2bTdPWV93WGtwREN1QUdURGs4VE5JdTdueHFyMTMtdkU3eDRaNEV0YjIwelJ2QkZkUG1RVVRYbHVGaDRzTklYNXNrcmJrd1ZrWnUxRU3SAdcBQVVfeXFMTmVNNzl2djRjMHpVNUU0dVFhdllVRW9UWkFYblViQTVVeW03RHNWcVFzT016cG5sN1c2WEExbTZRVHk5UGp3N0tOSnM2RTVRNUlIU3ZDR0ZVd0VFdjNTSmJlVnlROXBpNWJEUGxXaVdSWjlSWFc3WWlzQnFZM0JBMnhQTmlPTmdkeWg0MXFBVWxneWhxT2dsUUZEeUNCd3R1RmpFZnRrNXk2SXBNekVKRUQ4MU95b0tiN1JWVnhma1g1ZnF2MUs1OVpHSDI1RkNDU3U4aUhrVDQ?oc=5",
    "source": "WFTV",
    "feed": "Orange County Fire Rescue (news)",
    "category": "Local",
@@ -1220,6 +1545,15 @@
    "date": "2026-12-01T15:00:00+00:00"
   },
   {
+   "title": "Orlando names first woman fire chief in department\u2019s 141-year history",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQLXhGcmRERDhIc2xFdmRMMXFNbUNQLU0zXzY0b21EWEFMbHItWlpITERjNzY4OGcyY0t0S1VObTZ5OVZaYVlhTmpHU0UwcmRBQmtWOTNVYzQ4TVotVGotVUVJZTR5c1I3SHBrWE01MzY4RVlaUXk2cC0tV3Z0RkRteE80bllEZnFSREJSSzl4M2RGeDhTTmx2YkxHLXRvcEliSXdneEdPUXpYMEo3VThLT2Q2UU0ySlpJRDFOOA?oc=5",
+   "source": "WKMG",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
+   "summary": "",
+   "date": "2026-12-01T08:00:00+00:00"
+  },
+  {
    "title": "Florida firefighters back Bob Buckhorn for return to Mayor\u2019s Office",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLVktSFBrTUxFSUQwdUNEYk9oNnZ5YUEtUk8tcWN1ci01bGFaSnVRUzVEelpwTlhlTlhDbV9IMjJoUy1JUXFkQmFRbnVrdU5TS1d5XzQ3bDdMSjNseC1nVW94MUtHQ0FYNENsNldPRGNob3N3TjlPcVpRekdkS3ViVUFZMlJzM0xKWkU3ZThDaVF1b3BXTlNDTUtvTk01djNnQldueU9lalduM29vVVV0Qg?oc=5",
    "source": "Florida Politics",
@@ -1238,22 +1572,13 @@
    "date": "2026-11-30T17:09:20+00:00"
   },
   {
-   "title": "An open letter to Florida's firefighters and their unions: Get the lawyers in the room before you need them",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWkhRRG54MVA0ZzJLelRlY2hfV2VGVDc5QXJhNEdnV0V5aXZVTFpZREsza0FjNTV1bnpQbTJiejhUMVpQbFltZ0xzZ2cwbG5MOGtEdE9jSVdLMkhjMEVuOGthOVVlUmkyR1o0UnhRVGFxSkpxVTdzM0REcWd1WGM3TW8yejhVX2V0MUJ1UXhia095anUxb241bnBxSTlXUUkxUkljRnBKaVNWd3Q1dzZSWjVrUWxhZ3hVenZ3b2F2YkVDaEpGTGdkSDNkNDNGVTFq?oc=5",
-   "source": "Ocala Gazette",
-   "feed": "Central FL firefighter contracts (news)",
-   "category": "Union",
+   "title": "NBC 6. . Crews on Monday worked to put out a fire at a restaurant in Little Havana, fire rescue officials said.",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMEVYNC1NV3BtQ3ZaS0g3Y2pJNEFrUWg3eS03MkE2M2ZVZDE1b1A2Y2hsdjZHSi1sc0l3azJvNWtNNzc1YkhBZkZjNldDck9vZ0UteXViVmFkU0ZxYXhKR1liclBRNkNic3ppSnNqY0xFZmFPY1FnM1M3U09hWHQ3TmFKbHQ5bmNSQXBhRlBHLXJVcXFYaEwwSVhpc3JSMnZMc2VCNWVEampMWEUxWUh1d18xLUk4LVdWTkZ4T0Q1VUtNNHFhYm5aSHg0eFdsT0lIcDc4Y3pLelNtLVo0dmRLbA?oc=5",
+   "source": "Facebook",
+   "feed": "Florida Fire Service (news)",
+   "category": "Florida",
    "summary": "",
-   "date": "2026-11-05T08:00:00+00:00"
-  },
-  {
-   "title": "Northeast Florida public safety leaders warn passing Amendment 3 could bring police, fire service cuts",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQV3oxcGREdmMwZ1YyLXdSME5BMVFmM01vQldqM1NoOHZKRk9XLTlfZ0VhR0RHSHVUbThsQUlwNndSeGFSZk9tT25mQ0dXaUxpRmRrY090cEVNWV96bVJHMEhBZl9fN2J2TmNEUldCOHMyOGU1V2VzVVJPNUhMek9ibzJCNmJ3NG1IX2lQX3dmTlVjaVFRX3VpM3hxSDVVMVUwTlZLSTRYUWZITUFLUUNmWlNnOXJuZHFNSWxIUDJ2ZXl2aDBhSFQ1dnBhcndUMnRJTkFxX2RNcUFOM3hVSVR2dg?oc=5",
-   "source": "firstcoastnews.com",
-   "feed": "Florida Professional Firefighters (news)",
-   "category": "Union",
-   "summary": "",
-   "date": "2026-10-28T07:00:00+00:00"
+   "date": "2026-11-30T08:00:00+00:00"
   },
   {
    "title": "Several Florida public safety officials warn against Amendment 3",
@@ -1272,15 +1597,6 @@
    "category": "Union",
    "summary": "",
    "date": "2026-10-26T07:00:00+00:00"
-  },
-  {
-   "title": "Orange County School Board postpones meeting on teacher contract impasse",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNl85MHJUaWxIQ1V2RVU3Z3U3dFc0TlcyMlJjWmtZeE9mdXlILXF1VGpFQUZSS1BsQlZiemdsdnhxc0c4VGhBdklJOWFDOUZCVFExTVd2dXViUU9ROS03WUZodEh0am5DbUZsSFJyVUV6WUktU1ZzMmU3WEJXU2FCYmZWdVZ5cDNSa0RQSGlBcEpmWTR3ME9JNHdRNTByUlYzT0hJTXBGWG5HR2JLVzhCUWdJQXlENFV4RUZ3WS1DWnRfZw?oc=5",
-   "source": "WKMG",
-   "feed": "Central FL firefighter contracts (news)",
-   "category": "Union",
-   "summary": "",
-   "date": "2026-10-21T07:00:00+00:00"
   },
   {
    "title": "'We appreciate your commitment to public safety': Orange County firefighters union endorses Mike Haridopolos",
@@ -1331,8 +1647,8 @@
    "title": "Polk County, Firefighters Union Agreement Heads to Vote",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObEwwWlQwRnhKdnR5cF9kTEQzXzJlTTJqNkVHZGhoWC1lNVFHenJBelZkd29hQllWOUhsTDNzcTdmUnd5WENaWDBvYkNnX3FzUFV3LU1tOFRvdnZJbTlRdi1fY1lCTmhwdUtPYkNaSkhURUpfZ1drVmFIQ1V1QzBNN2VsbVdFMHJvd2x3?oc=5",
    "source": "Polk County Government (.gov)",
-   "feed": "Central FL firefighter contracts (news)",
-   "category": "Union",
+   "feed": "D-shift news (Florida)",
+   "category": "24/72",
    "summary": "",
    "date": "2026-09-30T07:00:00+00:00"
   },
@@ -1400,15 +1716,6 @@
    "date": "2026-09-04T07:00:00+00:00"
   },
   {
-   "title": "Florida Professional Firefighters rally behind Byron Donalds for governor",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQUUzYUdBOUpxQlFraUJkRHNkWWRPWXZtVHh1MVBHTEpDeFRhc3hmWWdIaGdYQXoxNE9kSk1fM0QtQXhzRkZGTVZ4Ums1VEFzQ2ZPRlB4MlhpTklpaXFjOVZUUTdJbnpEcW1wRGRyVVUtMEtuc1g3c1Q5NDJ3U0JUWnV0WUxOMzZJcDB3TzUxXzBFN2xncEhWMVFRY1YxOTg?oc=5",
-   "source": "Florida\u2019s Voice",
-   "feed": "Florida Professional Firefighters (news)",
-   "category": "Union",
-   "summary": "",
-   "date": "2026-08-31T07:00:00+00:00"
-  },
-  {
    "title": "Florida Professional Fighters Endorse Byron Donalds for Governor",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOclBxcnEyekZ4eHRfU2FXVDBZNzlxcGkwTFQyeEROYjVGOEhhM1hjaUhyVGRUd1ZnWnNfSkxJRkxOMThtQnRTdV9JNmk3aVI2WGdXT2VSMEZuTWxPLU9ncWZPRmRZNk5Yd2UwdWlHQ1NEMkxYQlY0RmMtY21ObGR5NVpONnFyV21uVlc5WEIyeWNyUzU0Z3VtOEVXb242WDhvVVE?oc=5",
    "source": "Floridian Press",
@@ -1421,8 +1728,8 @@
    "title": "Keeping competitive",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jeUJ4eEFpY0dyQjUyUHF1am9WSmp5WEdSMzJaRWpsczBCb09lRElfb3ZxNFhNUmdOaFN4Y3UzN3FpUUJyOUdKc1RxM25ObjcyOVk5azRZRGhvcXJsU1E?oc=5",
    "source": "Ocala Gazette",
-   "feed": "Central FL firefighter contracts (news)",
-   "category": "Union",
+   "feed": "24/72 schedule news (Florida)",
+   "category": "24/72",
    "summary": "",
    "date": "2026-08-12T07:00:00+00:00"
   },
@@ -1499,20 +1806,20 @@
    "date": "2026-07-17T07:00:00+00:00"
   },
   {
-   "title": "Polk County Fire Rescue to approve new Delta shift schedule to reduce hours, overtime",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUktjWDlxanFoZjJ1MkN1M3pWM082SFhUdkxpbGtDTkdHX2hlQ2pJc3BScFlOU1IwcGthQ2ZWejZ4bDdaTDYtNkk0VmRwVWxiaW9XYUttaUI0RHhWS3kwYVJ5aVIxd2dYVmxRSnJNMWJrVXYzdktJLWF4ZHdWYUNpSGVNRGRkVE4yNXdVMW80bHlQWmZWelJwX2t0aEszMzhaNkF0TnppZXFGbkUyb1HSAbMBQVVfeXFMUFU4Uk1LNEhhTlV6c3J2WWhTWGxKV01HdnluMFlaT09JWTQ0aThmZnpVZDFlemRFVEVoeXBiT0pQNV9YanRhYnpCbG5JM1R6WFo1X3BMMjJyMU5KOWxqTFVpNWw1NDNnSGlMMXhUelVYV3FNR21CbloxSkJWSF9MemtaMEdERmstRy1od1ZEamdIOWUzRVQyQUNUdTZzLUJLUUR2aDlVRGxMakN1empIbXR4THM?oc=5",
-   "source": "FOX 13 Tampa Bay",
-   "feed": "Central FL firefighter contracts (news)",
-   "category": "Union",
-   "summary": "",
-   "date": "2026-07-16T07:00:00+00:00"
-  },
-  {
    "title": "Florida Professional Firefighters Raises Funding Concerns with Property Tax Amendment - WNDB",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPZlF3Z0E0ZmhhVjNHNEtVMS1xWjJFSmk4eThDTUtlQTI5b1QtSU55MmZUc2NlV2hXR1hxczhFTXVTSi1UYkJuQVRiZEQ5U000VzJRVnhlTzhKZ3F3UFIxREJhdkFIeWlsdmYxQ2JIVEl6Vy1jOXh6d1NSZi0zZ0g0b1ZnVFdEQk84aUFKYTVoYUNYQm5OVXhjMFNuQVpQOG5OeTc5VlR3aHEwWlQ1NHFnUENBeTF3VF81Qkk4QmpSU0pMUGRHLWhKUw?oc=5",
    "source": "News Daytona Beach",
    "feed": "Florida Professional Firefighters (news)",
    "category": "Union",
+   "summary": "",
+   "date": "2026-07-16T07:00:00+00:00"
+  },
+  {
+   "title": "Polk County Fire Rescue to approve new Delta shift schedule to reduce hours, overtime",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUktjWDlxanFoZjJ1MkN1M3pWM082SFhUdkxpbGtDTkdHX2hlQ2pJc3BScFlOU1IwcGthQ2ZWejZ4bDdaTDYtNkk0VmRwVWxiaW9XYUttaUI0RHhWS3kwYVJ5aVIxd2dYVmxRSnJNMWJrVXYzdktJLWF4ZHdWYUNpSGVNRGRkVE4yNXdVMW80bHlQWmZWelJwX2t0aEszMzhaNkF0TnppZXFGbkUyb1HSAbMBQVVfeXFMUFU4Uk1LNEhhTlV6c3J2WWhTWGxKV01HdnluMFlaT09JWTQ0aThmZnpVZDFlemRFVEVoeXBiT0pQNV9YanRhYnpCbG5JM1R6WFo1X3BMMjJyMU5KOWxqTFVpNWw1NDNnSGlMMXhUelVYV3FNR21CbloxSkJWSF9MemtaMEdERmstRy1od1ZEamdIOWUzRVQyQUNUdTZzLUJLUUR2aDlVRGxMakN1empIbXR4THM?oc=5",
+   "source": "FOX 13 Tampa Bay",
+   "feed": "D-shift news (Florida)",
+   "category": "24/72",
    "summary": "",
    "date": "2026-07-16T07:00:00+00:00"
   },
@@ -1529,8 +1836,8 @@
    "title": "Polk County and firefighters union tentatively agree on new D shift",
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOa1p5UU1NQzJMR1FFT2JFNmg1NTZsZW0tN1RFNWRLWER5d0lkMHBJRnUyTTgxRzdHdXBSalMzSW4wU0VJb3pvblBpcnM4REE1Q09tNEQtWDNKTXFpVVJfYm5UcUFicFhBc1RTQVYya0VPMnN6RldvWW1kaWQyejUxblhJbV9ULWlVOWlIMWFjWWpuVjBrZllranJQczhxN2phd05oM2R1Mm1Rd21QS0UzWVpDWEgxOXpyeGFXck92LUJDam1fRkdEMzJaSGZaQk85RjZsT29KcmI?oc=5",
    "source": "Lakeland Ledger",
-   "feed": "Central FL firefighter contracts (news)",
-   "category": "Union",
+   "feed": "D-shift news (Florida)",
+   "category": "24/72",
    "summary": "",
    "date": "2026-07-15T07:00:00+00:00"
   },
@@ -1538,8 +1845,17 @@
    "title": "Polk County and Firefighters Union Tentatively Agree Upon D-Shift",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbFh3T0hDNUYxZkxRYlIzRHBWdDl0cVJVYTZyVnFvRENxRW4xVEpoaUJrQkJNT1BPS0tvdE9lV19qc3B4b2tJYUhwWEw0NjZTQndUUVR1aEN6M2VjV1VUWjg3bVhwTktJQ1gtSnBRZU04RUJ0LXd3NEdlcFlfSGU2THRacEl6MzlBek1oWW1XLWc3YkxJOXlRVm5R?oc=5",
    "source": "Polk County Government (.gov)",
-   "feed": "Central FL firefighter contracts (news)",
-   "category": "Union",
+   "feed": "D-shift news (Florida)",
+   "category": "24/72",
+   "summary": "",
+   "date": "2026-07-14T07:00:00+00:00"
+  },
+  {
+   "title": "Polk County Takes Step Toward Four-Shift Fire Schedule Which Could Benefit Firefighters and the Communities They Serve \u2014 Local News",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVTR4QW9QNmx6QnRobVMtdGRnZW1SNkdLTjBHZ0NfcVB2WkoyajJ4dGE5M3c4MEhSQ1l1ejFQZHljMmlUeUFHbFFMUVhtOGZ4Nk5meDgzZlhZeWRldVM3dUVGR2JkMGNMT3g4TlhoTXA4dkZybGxuZTZ1QXFCVFBKSzZ0empIVGtWYmc5YTkwOUp0X1hJQnZrbkE3WmxScV9vQnZqVXVweHY5bjVyMGZ6RlRzTC1Fa3E2bTFBNm1UeGJpLWVMRkNpQWxwUUNNdUwwRnI4b1NDeGU2NUxOT24yeXdLVzAyN2p3?oc=5",
+   "source": "Daily Ridge",
+   "feed": "D-shift news (Florida)",
+   "category": "24/72",
    "summary": "",
    "date": "2026-07-14T07:00:00+00:00"
   }
